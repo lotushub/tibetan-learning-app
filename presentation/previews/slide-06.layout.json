@@ -1,0 +1,2504 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/xvwx87",
+    "id": "xvwx87",
+    "slide": 6,
+    "layoutId": "711b9c8e-d964-4399-a9eb-24e6090711a2",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "506230ae-ce0f-4811-a0e9-b0151921f7ae",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "711b9c8e-d964-4399-a9eb-24e6090711a2",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "506230ae-ce0f-4811-a0e9-b0151921f7ae",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "506230ae-ce0f-4811-a0e9-b0151921f7ae",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ixczed8v",
+      "id": "1",
+      "name": "close-bg",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0"
+      },
+      "geometry": "rect",
+      "fillColor": "#071322"
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tovahoza",
+      "id": "2",
+      "name": "kicker",
+      "bbox": [
+        108,
+        78,
+        1704,
+        22
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "WHY IT MATTERS",
+      "textPreview": "WHY IT MATTERS",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "WHY IT MATTERS"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "WHY IT MATTERS",
+          "runs": [
+            {
+              "index": 1,
+              "text": "WHY IT MATTERS",
+              "fontSize": 18,
+              "color": "#FFD54F",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/032lszqt",
+      "id": "3",
+      "name": "slide-title",
+      "bbox": [
+        108,
+        114,
+        1314,
+        158
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.1"
+      },
+      "geometry": "rect",
+      "text": "A small app can make heritage language practice feel approachable.",
+      "textPreview": "A small app can make heritage language practice feel approachable.",
+      "resolvedFontSize": 60,
+      "resolvedTextStyle": {
+        "fontSize": 60,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "A small app can make heritage language practice"
+          },
+          {
+            "index": 2,
+            "text": "feel approachable."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "A small app can make heritage language practice feel approachable.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "A small app can make heritage language practice feel approachable.",
+              "fontSize": 60,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bulwval8",
+      "id": "4",
+      "name": "slide-subtitle",
+      "bbox": [
+        108,
+        286,
+        1224,
+        92
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.2"
+      },
+      "geometry": "rect",
+      "text": "The MVP is ready to demo as a learning flow, an AI culture feature, and a lightweight progress logger.",
+      "textPreview": "The MVP is ready to demo as a learning flow, an AI culture feature, and a lightweight progress logger.",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The MVP is ready to demo as a learning flow, an AI culture feature, and a lightweight progress"
+          },
+          {
+            "index": 2,
+            "text": "logger."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The MVP is ready to demo as a learning flow, an AI culture feature, and a lightweight progress logger.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The MVP is ready to demo as a learning flow, an AI culture feature, and a lightweight progress logger.",
+              "fontSize": 30,
+              "color": "#DDECD8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i9s36hcr",
+      "id": "5",
+      "name": "beat-dot-1",
+      "bbox": [
+        108,
+        546,
+        88,
+        88
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.0.0"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#58CC02"
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/p0bi9s36",
+      "id": "6",
+      "name": "beat-num-1",
+      "bbox": [
+        144,
+        570,
+        16,
+        40
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "1",
+      "textPreview": "1",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1",
+              "fontSize": 34,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0fepkzup",
+      "id": "7",
+      "name": "beat-label-1",
+      "bbox": [
+        222,
+        540,
+        790,
+        42
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.0.1.0"
+      },
+      "geometry": "rect",
+      "text": "Cultural connection",
+      "textPreview": "Cultural connection",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Cultural connection"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Cultural connection",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Cultural connection",
+              "fontSize": 34,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/byhgn29g",
+      "id": "8",
+      "name": "beat-text-1",
+      "bbox": [
+        222,
+        588,
+        526,
+        52
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.0.1.1"
+      },
+      "geometry": "rect",
+      "text": "Language basics and history sit in the same kid-friendly space.",
+      "textPreview": "Language basics and history sit in the same kid-friendly space.",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "fontSize": 21,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Language basics and history sit in the same kid-friendly"
+          },
+          {
+            "index": 2,
+            "text": "space."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Language basics and history sit in the same kid-friendly space.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Language basics and history sit in the same kid-friendly space.",
+              "fontSize": 21,
+              "color": "#DDECD8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/idonyd0z",
+      "id": "9",
+      "name": "beat-dot-2",
+      "bbox": [
+        108,
+        670,
+        88,
+        88
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.1.0"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#1CB0F6"
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c7u54zid",
+      "id": "10",
+      "name": "beat-num-2",
+      "bbox": [
+        144,
+        694,
+        16,
+        40
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.1.0.0"
+      },
+      "geometry": "rect",
+      "text": "2",
+      "textPreview": "2",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "2"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2",
+          "runs": [
+            {
+              "index": 1,
+              "text": "2",
+              "fontSize": 34,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1orytsvu",
+      "id": "11",
+      "name": "beat-label-2",
+      "bbox": [
+        222,
+        664,
+        790,
+        42
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.1.1.0"
+      },
+      "geometry": "rect",
+      "text": "Demo-ready MVP",
+      "textPreview": "Demo-ready MVP",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Demo-ready MVP"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Demo-ready MVP",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Demo-ready MVP",
+              "fontSize": 34,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u18jqh0f",
+      "id": "12",
+      "name": "beat-text-2",
+      "bbox": [
+        222,
+        712,
+        630,
+        52
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.1.1.1"
+      },
+      "geometry": "rect",
+      "text": "Lessons, checks, audio slicing, history tasks, and logging are implemented.",
+      "textPreview": "Lessons, checks, audio slicing, history tasks, and logging are implemented.",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "fontSize": 21,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Lessons, checks, audio slicing, history tasks, and logging are implemented."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Lessons, checks, audio slicing, history tasks, and logging are implemented.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Lessons, checks, audio slicing, history tasks, and logging are implemented.",
+              "fontSize": 21,
+              "color": "#DDECD8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jm1cfa9w",
+      "id": "13",
+      "name": "beat-dot-3",
+      "bbox": [
+        108,
+        790,
+        88,
+        88
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.2.0"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#FFD54F"
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cfa9w3m9",
+      "id": "14",
+      "name": "beat-num-3",
+      "bbox": [
+        144,
+        814,
+        16,
+        40
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.2.0.0"
+      },
+      "geometry": "rect",
+      "text": "3",
+      "textPreview": "3",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "3"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "3",
+          "runs": [
+            {
+              "index": 1,
+              "text": "3",
+              "fontSize": 34,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1032lszq",
+      "id": "15",
+      "name": "beat-label-3",
+      "bbox": [
+        222,
+        796,
+        790,
+        42
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.2.1.0"
+      },
+      "geometry": "rect",
+      "text": "Clear next steps",
+      "textPreview": "Clear next steps",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Clear next steps"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Clear next steps",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Clear next steps",
+              "fontSize": 34,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u9knih4b",
+      "id": "16",
+      "name": "beat-text-3",
+      "bbox": [
+        222,
+        844,
+        612,
+        26
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.2.1.1"
+      },
+      "geometry": "rect",
+      "text": "Add more reviewed audio, expand curriculum, and build a teacher view.",
+      "textPreview": "Add more reviewed audio, expand curriculum, and build a teacher view.",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "fontSize": 21,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Add more reviewed audio, expand curriculum, and build a teacher view."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Add more reviewed audio, expand curriculum, and build a teacher view.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Add more reviewed audio, expand curriculum, and build a teacher view.",
+              "fontSize": 21,
+              "color": "#DDECD8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/judg7ads",
+      "id": "17",
+      "name": "demo-sequence",
+      "bbox": [
+        1072.2,
+        456,
+        739.8,
+        510
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.1"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#102818",
+      "lineColor": "#315F37",
+      "lineWidth": 2
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cj6tovah",
+      "id": "18",
+      "name": "demo-title",
+      "bbox": [
+        1110,
+        494,
+        664,
+        42
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.1.0.0"
+      },
+      "geometry": "rect",
+      "text": "Live demo sequence",
+      "textPreview": "Live demo sequence",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Live demo sequence"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Live demo sequence",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Live demo sequence",
+              "fontSize": 34,
+              "color": "#FFD54F",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/54zidony",
+      "id": "19",
+      "name": "demo-list",
+      "bbox": [
+        1110,
+        556,
+        664,
+        168
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.1.0.1"
+      },
+      "geometry": "rect",
+      "text": "1. Open Lesson 1\n2. Show learn card\n3. Complete a Tibetan-only check\n4. Create a History Corner task\n5. Show saved activity log",
+      "textPreview": "1. Open Lesson 1 | 2. Show learn card | 3. Complete a Tibetan-only check | 4. Create a History Corner task | 5. Show saved activity log",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "fontSize": 28,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 5,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1. Open Lesson 1"
+          },
+          {
+            "index": 2,
+            "text": "2. Show learn card"
+          },
+          {
+            "index": 3,
+            "text": "3. Complete a Tibetan-only check"
+          },
+          {
+            "index": 4,
+            "text": "4. Create a History Corner task"
+          },
+          {
+            "index": 5,
+            "text": "5. Show saved activity log"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1. Open Lesson 1",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1. Open Lesson 1",
+              "fontSize": 28,
+              "color": "#FFFFFF"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "2. Show learn card",
+          "runs": [
+            {
+              "index": 1,
+              "text": "2. Show learn card",
+              "fontSize": 28,
+              "color": "#FFFFFF"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "3. Complete a Tibetan-only check",
+          "runs": [
+            {
+              "index": 1,
+              "text": "3. Complete a Tibetan-only check",
+              "fontSize": 28,
+              "color": "#FFFFFF"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "text": "4. Create a History Corner task",
+          "runs": [
+            {
+              "index": 1,
+              "text": "4. Create a History Corner task",
+              "fontSize": 28,
+              "color": "#FFFFFF"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "text": "5. Show saved activity log",
+          "runs": [
+            {
+              "index": 1,
+              "text": "5. Show saved activity log",
+              "fontSize": 28,
+              "color": "#FFFFFF"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": [
+    {
+      "index": 1,
+      "frame": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "baseUnit": 8,
+      "root": {
+        "path": "0",
+        "kind": "panel",
+        "name": "close-bg",
+        "requestedSize": {
+          "width": {
+            "mode": "fill",
+            "value": 1
+          },
+          "height": {
+            "mode": "fill",
+            "value": 1
+          }
+        },
+        "intrinsicSize": {
+          "width": 0,
+          "height": 0
+        },
+        "frame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "snappedFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "children": [
+          {
+            "path": "0.0",
+            "kind": "column",
+            "name": "close-root",
+            "requestedSize": {
+              "width": {
+                "mode": "fill",
+                "value": 1
+              },
+              "height": {
+                "mode": "fill",
+                "value": 1
+              }
+            },
+            "intrinsicSize": {
+              "width": 216,
+              "height": 497.6
+            },
+            "frame": {
+              "left": 0,
+              "top": 0,
+              "width": 1920,
+              "height": 1080
+            },
+            "children": [
+              {
+                "path": "0.0.0",
+                "kind": "column",
+                "name": "title-stack",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 1314.63,
+                  "height": 299.6
+                },
+                "frame": {
+                  "left": 108,
+                  "top": 78,
+                  "width": 1704,
+                  "height": 299.6
+                },
+                "children": [
+                  {
+                    "path": "0.0.0.0",
+                    "kind": "text",
+                    "name": "kicker",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 21.6
+                    },
+                    "frame": {
+                      "left": 108,
+                      "top": 78,
+                      "width": 1704,
+                      "height": 21.6
+                    },
+                    "snappedFrame": {
+                      "left": 108,
+                      "top": 78,
+                      "width": 1704,
+                      "height": 22
+                    },
+                    "children": [],
+                    "text": "WHY IT MATTERS",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/tovahoza",
+                      "id": "2",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "kind": "text",
+                    "name": "slide-title",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 1480
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 158
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 1314.63,
+                      "height": 158
+                    },
+                    "frame": {
+                      "left": 108,
+                      "top": 113.6,
+                      "width": 1314.63,
+                      "height": 158
+                    },
+                    "snappedFrame": {
+                      "left": 108,
+                      "top": 114,
+                      "width": 1314,
+                      "height": 158
+                    },
+                    "children": [],
+                    "text": "A small app can make heritage language practice feel approachable.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/032lszqt",
+                      "id": "3",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.2",
+                    "kind": "text",
+                    "name": "slide-subtitle",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 1240
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 92
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 1224.72,
+                      "height": 92
+                    },
+                    "frame": {
+                      "left": 108,
+                      "top": 285.6,
+                      "width": 1224.72,
+                      "height": 92
+                    },
+                    "snappedFrame": {
+                      "left": 108,
+                      "top": 286,
+                      "width": 1224,
+                      "height": 92
+                    },
+                    "children": [],
+                    "text": "The MVP is ready to demo as a learning flow, an AI culture feature, and a lightweight progress logger.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/bulwval8",
+                      "id": "4",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 14,
+                "effectiveGap": 14,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 108,
+                  "top": 78,
+                  "width": 1704,
+                  "height": 299.6
+                },
+                "items": [
+                  {
+                    "path": "0.0.0.0",
+                    "frame": {
+                      "left": 108,
+                      "top": 78,
+                      "width": 1704,
+                      "height": 21.6
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "frame": {
+                      "left": 108,
+                      "top": 113.6,
+                      "width": 1314.63,
+                      "height": 158
+                    }
+                  },
+                  {
+                    "path": "0.0.0.2",
+                    "frame": {
+                      "left": 108,
+                      "top": 285.6,
+                      "width": 1224.72,
+                      "height": 92
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.1",
+                "kind": "grid",
+                "name": "close-grid",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 60,
+                  "height": 510
+                },
+                "frame": {
+                  "left": 108,
+                  "top": 419.6,
+                  "width": 1704,
+                  "height": 582.4
+                },
+                "children": [
+                  {
+                    "path": "0.0.1.0",
+                    "kind": "column",
+                    "name": "close-proof",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 316
+                    },
+                    "frame": {
+                      "left": 108,
+                      "top": 540,
+                      "width": 904.2,
+                      "height": 340
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.1.0.0",
+                        "kind": "row",
+                        "name": "beat-1",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 114,
+                          "height": 88
+                        },
+                        "frame": {
+                          "left": 108,
+                          "top": 540,
+                          "width": 904.2,
+                          "height": 99.2
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.1.0.0.0",
+                            "kind": "panel",
+                            "name": "beat-dot-1",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 88
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 17.23,
+                              "height": 40.8
+                            },
+                            "frame": {
+                              "left": 108,
+                              "top": 546,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "snappedFrame": {
+                              "left": 108,
+                              "top": 546,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "children": [
+                              {
+                                "path": "0.0.1.0.0.0.0",
+                                "kind": "text",
+                                "name": "beat-num-1",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "hug"
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 17.23,
+                                  "height": 40.8
+                                },
+                                "frame": {
+                                  "left": 144,
+                                  "top": 570,
+                                  "width": 16,
+                                  "height": 40
+                                },
+                                "snappedFrame": {
+                                  "left": 144,
+                                  "top": 570,
+                                  "width": 16,
+                                  "height": 40
+                                },
+                                "children": [],
+                                "text": "1",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/p0bi9s36",
+                                  "id": "6",
+                                  "kind": "shape"
+                                }
+                              }
+                            ],
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            },
+                            "align": "center",
+                            "justify": "center",
+                            "contentFrame": {
+                              "left": 108,
+                              "top": 546,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "element": {
+                              "aid": "sh/i9s36hcr",
+                              "id": "5",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.0.1",
+                            "kind": "column",
+                            "name": "beat-copy-1",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 526.69,
+                              "height": 74
+                            },
+                            "frame": {
+                              "left": 222,
+                              "top": 540,
+                              "width": 790.2,
+                              "height": 100
+                            },
+                            "children": [
+                              {
+                                "path": "0.0.1.0.0.1.0",
+                                "kind": "text",
+                                "name": "beat-label-1",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "fill",
+                                    "value": 1
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 0,
+                                  "height": 40.8
+                                },
+                                "frame": {
+                                  "left": 222,
+                                  "top": 540,
+                                  "width": 790.2,
+                                  "height": 40.8
+                                },
+                                "snappedFrame": {
+                                  "left": 222,
+                                  "top": 540,
+                                  "width": 790,
+                                  "height": 42
+                                },
+                                "children": [],
+                                "text": "Cultural connection",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/0fepkzup",
+                                  "id": "7",
+                                  "kind": "shape"
+                                }
+                              },
+                              {
+                                "path": "0.0.1.0.0.1.1",
+                                "kind": "text",
+                                "name": "beat-text-1",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "wrap",
+                                    "max": 1040
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 526.69,
+                                  "height": 25.2
+                                },
+                                "frame": {
+                                  "left": 222,
+                                  "top": 588.8,
+                                  "width": 526.69,
+                                  "height": 50.4
+                                },
+                                "snappedFrame": {
+                                  "left": 222,
+                                  "top": 588,
+                                  "width": 526,
+                                  "height": 52
+                                },
+                                "children": [],
+                                "text": "Language basics and history sit in the same kid-friendly space.",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/byhgn29g",
+                                  "id": "8",
+                                  "kind": "shape"
+                                }
+                              }
+                            ],
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            },
+                            "gap": 8,
+                            "effectiveGap": 8,
+                            "justifyOffset": 0,
+                            "align": "start",
+                            "justify": "start",
+                            "contentFrame": {
+                              "left": 222,
+                              "top": 540,
+                              "width": 790.2,
+                              "height": 100
+                            },
+                            "items": [
+                              {
+                                "path": "0.0.1.0.0.1.0",
+                                "frame": {
+                                  "left": 222,
+                                  "top": 540,
+                                  "width": 790.2,
+                                  "height": 40.8
+                                }
+                              },
+                              {
+                                "path": "0.0.1.0.0.1.1",
+                                "frame": {
+                                  "left": 222,
+                                  "top": 588.8,
+                                  "width": 526.69,
+                                  "height": 50.4
+                                }
+                              }
+                            ]
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 26,
+                        "effectiveGap": 26,
+                        "justifyOffset": 0,
+                        "align": "center",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 108,
+                          "top": 540,
+                          "width": 904.2,
+                          "height": 99.2
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.1.0.0.0",
+                            "frame": {
+                              "left": 108,
+                              "top": 546,
+                              "width": 88,
+                              "height": 88
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.0.1",
+                            "frame": {
+                              "left": 222,
+                              "top": 540,
+                              "width": 790.2,
+                              "height": 100
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "path": "0.0.1.0.1",
+                        "kind": "row",
+                        "name": "beat-2",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 114,
+                          "height": 88
+                        },
+                        "frame": {
+                          "left": 108,
+                          "top": 665.2,
+                          "width": 904.2,
+                          "height": 99.2
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.1.0.1.0",
+                            "kind": "panel",
+                            "name": "beat-dot-2",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 88
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 17.23,
+                              "height": 40.8
+                            },
+                            "frame": {
+                              "left": 108,
+                              "top": 670,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "snappedFrame": {
+                              "left": 108,
+                              "top": 670,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "children": [
+                              {
+                                "path": "0.0.1.0.1.0.0",
+                                "kind": "text",
+                                "name": "beat-num-2",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "hug"
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 17.23,
+                                  "height": 40.8
+                                },
+                                "frame": {
+                                  "left": 144,
+                                  "top": 694,
+                                  "width": 16,
+                                  "height": 40
+                                },
+                                "snappedFrame": {
+                                  "left": 144,
+                                  "top": 694,
+                                  "width": 16,
+                                  "height": 40
+                                },
+                                "children": [],
+                                "text": "2",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/c7u54zid",
+                                  "id": "10",
+                                  "kind": "shape"
+                                }
+                              }
+                            ],
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            },
+                            "align": "center",
+                            "justify": "center",
+                            "contentFrame": {
+                              "left": 108,
+                              "top": 670,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "element": {
+                              "aid": "sh/idonyd0z",
+                              "id": "9",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.1.1",
+                            "kind": "column",
+                            "name": "beat-copy-2",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 629.36,
+                              "height": 74
+                            },
+                            "frame": {
+                              "left": 222,
+                              "top": 664,
+                              "width": 790.2,
+                              "height": 100
+                            },
+                            "children": [
+                              {
+                                "path": "0.0.1.0.1.1.0",
+                                "kind": "text",
+                                "name": "beat-label-2",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "fill",
+                                    "value": 1
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 0,
+                                  "height": 40.8
+                                },
+                                "frame": {
+                                  "left": 222,
+                                  "top": 664,
+                                  "width": 790.2,
+                                  "height": 40.8
+                                },
+                                "snappedFrame": {
+                                  "left": 222,
+                                  "top": 664,
+                                  "width": 790,
+                                  "height": 42
+                                },
+                                "children": [],
+                                "text": "Demo-ready MVP",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/1orytsvu",
+                                  "id": "11",
+                                  "kind": "shape"
+                                }
+                              },
+                              {
+                                "path": "0.0.1.0.1.1.1",
+                                "kind": "text",
+                                "name": "beat-text-2",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "wrap",
+                                    "max": 1040
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 629.36,
+                                  "height": 25.2
+                                },
+                                "frame": {
+                                  "left": 222,
+                                  "top": 712.8,
+                                  "width": 629.36,
+                                  "height": 50.4
+                                },
+                                "snappedFrame": {
+                                  "left": 222,
+                                  "top": 712,
+                                  "width": 630,
+                                  "height": 52
+                                },
+                                "children": [],
+                                "text": "Lessons, checks, audio slicing, history tasks, and logging are implemented.",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/u18jqh0f",
+                                  "id": "12",
+                                  "kind": "shape"
+                                }
+                              }
+                            ],
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            },
+                            "gap": 8,
+                            "effectiveGap": 8,
+                            "justifyOffset": 0,
+                            "align": "start",
+                            "justify": "start",
+                            "contentFrame": {
+                              "left": 222,
+                              "top": 664,
+                              "width": 790.2,
+                              "height": 100
+                            },
+                            "items": [
+                              {
+                                "path": "0.0.1.0.1.1.0",
+                                "frame": {
+                                  "left": 222,
+                                  "top": 664,
+                                  "width": 790.2,
+                                  "height": 40.8
+                                }
+                              },
+                              {
+                                "path": "0.0.1.0.1.1.1",
+                                "frame": {
+                                  "left": 222,
+                                  "top": 712.8,
+                                  "width": 629.36,
+                                  "height": 50.4
+                                }
+                              }
+                            ]
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 26,
+                        "effectiveGap": 26,
+                        "justifyOffset": 0,
+                        "align": "center",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 108,
+                          "top": 665.2,
+                          "width": 904.2,
+                          "height": 99.2
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.1.0.1.0",
+                            "frame": {
+                              "left": 108,
+                              "top": 670,
+                              "width": 88,
+                              "height": 88
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.1.1",
+                            "frame": {
+                              "left": 222,
+                              "top": 664,
+                              "width": 790.2,
+                              "height": 100
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "path": "0.0.1.0.2",
+                        "kind": "row",
+                        "name": "beat-3",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 114,
+                          "height": 88
+                        },
+                        "frame": {
+                          "left": 108,
+                          "top": 790.4,
+                          "width": 904.2,
+                          "height": 88
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.1.0.2.0",
+                            "kind": "panel",
+                            "name": "beat-dot-3",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 88
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 17.23,
+                              "height": 40.8
+                            },
+                            "frame": {
+                              "left": 108,
+                              "top": 790,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "snappedFrame": {
+                              "left": 108,
+                              "top": 790,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "children": [
+                              {
+                                "path": "0.0.1.0.2.0.0",
+                                "kind": "text",
+                                "name": "beat-num-3",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "hug"
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 17.23,
+                                  "height": 40.8
+                                },
+                                "frame": {
+                                  "left": 144,
+                                  "top": 814,
+                                  "width": 16,
+                                  "height": 40
+                                },
+                                "snappedFrame": {
+                                  "left": 144,
+                                  "top": 814,
+                                  "width": 16,
+                                  "height": 40
+                                },
+                                "children": [],
+                                "text": "3",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/cfa9w3m9",
+                                  "id": "14",
+                                  "kind": "shape"
+                                }
+                              }
+                            ],
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            },
+                            "align": "center",
+                            "justify": "center",
+                            "contentFrame": {
+                              "left": 108,
+                              "top": 790,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "element": {
+                              "aid": "sh/jm1cfa9w",
+                              "id": "13",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.2.1",
+                            "kind": "column",
+                            "name": "beat-copy-3",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 611.38,
+                              "height": 74
+                            },
+                            "frame": {
+                              "left": 222,
+                              "top": 796,
+                              "width": 790.2,
+                              "height": 76
+                            },
+                            "children": [
+                              {
+                                "path": "0.0.1.0.2.1.0",
+                                "kind": "text",
+                                "name": "beat-label-3",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "fill",
+                                    "value": 1
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 0,
+                                  "height": 40.8
+                                },
+                                "frame": {
+                                  "left": 222,
+                                  "top": 796,
+                                  "width": 790.2,
+                                  "height": 40.8
+                                },
+                                "snappedFrame": {
+                                  "left": 222,
+                                  "top": 796,
+                                  "width": 790,
+                                  "height": 42
+                                },
+                                "children": [],
+                                "text": "Clear next steps",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/1032lszq",
+                                  "id": "15",
+                                  "kind": "shape"
+                                }
+                              },
+                              {
+                                "path": "0.0.1.0.2.1.1",
+                                "kind": "text",
+                                "name": "beat-text-3",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "wrap",
+                                    "max": 1040
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 611.38,
+                                  "height": 25.2
+                                },
+                                "frame": {
+                                  "left": 222,
+                                  "top": 844.8,
+                                  "width": 611.38,
+                                  "height": 25.2
+                                },
+                                "snappedFrame": {
+                                  "left": 222,
+                                  "top": 844,
+                                  "width": 612,
+                                  "height": 26
+                                },
+                                "children": [],
+                                "text": "Add more reviewed audio, expand curriculum, and build a teacher view.",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/u9knih4b",
+                                  "id": "16",
+                                  "kind": "shape"
+                                }
+                              }
+                            ],
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            },
+                            "gap": 8,
+                            "effectiveGap": 8,
+                            "justifyOffset": 0,
+                            "align": "start",
+                            "justify": "start",
+                            "contentFrame": {
+                              "left": 222,
+                              "top": 796,
+                              "width": 790.2,
+                              "height": 76
+                            },
+                            "items": [
+                              {
+                                "path": "0.0.1.0.2.1.0",
+                                "frame": {
+                                  "left": 222,
+                                  "top": 796,
+                                  "width": 790.2,
+                                  "height": 40.8
+                                }
+                              },
+                              {
+                                "path": "0.0.1.0.2.1.1",
+                                "frame": {
+                                  "left": 222,
+                                  "top": 844.8,
+                                  "width": 611.38,
+                                  "height": 25.2
+                                }
+                              }
+                            ]
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 26,
+                        "effectiveGap": 26,
+                        "justifyOffset": 0,
+                        "align": "center",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 108,
+                          "top": 790.4,
+                          "width": 904.2,
+                          "height": 88
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.1.0.2.0",
+                            "frame": {
+                              "left": 108,
+                              "top": 790,
+                              "width": 88,
+                              "height": 88
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.2.1",
+                            "frame": {
+                              "left": 222,
+                              "top": 796,
+                              "width": 790.2,
+                              "height": 76
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 26,
+                    "effectiveGap": 26,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 108,
+                      "top": 540,
+                      "width": 904.2,
+                      "height": 340
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.1.0.0",
+                        "frame": {
+                          "left": 108,
+                          "top": 540,
+                          "width": 904.2,
+                          "height": 99.2
+                        }
+                      },
+                      {
+                        "path": "0.0.1.0.1",
+                        "frame": {
+                          "left": 108,
+                          "top": 665.2,
+                          "width": 904.2,
+                          "height": 99.2
+                        }
+                      },
+                      {
+                        "path": "0.0.1.0.2",
+                        "frame": {
+                          "left": 108,
+                          "top": 790.4,
+                          "width": 904.2,
+                          "height": 88
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "path": "0.0.1.1",
+                    "kind": "panel",
+                    "name": "demo-sequence",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 510
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 76,
+                      "height": 76
+                    },
+                    "frame": {
+                      "left": 1072.2,
+                      "top": 456,
+                      "width": 739.8,
+                      "height": 510
+                    },
+                    "snappedFrame": {
+                      "left": 1072.2,
+                      "top": 456,
+                      "width": 739.8,
+                      "height": 510
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.1.1.0",
+                        "kind": "column",
+                        "name": "demo-sequence-col",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 230.8
+                        },
+                        "frame": {
+                          "left": 1110.2,
+                          "top": 494,
+                          "width": 663.8,
+                          "height": 434
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.1.1.0.0",
+                            "kind": "text",
+                            "name": "demo-title",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 40.8
+                            },
+                            "frame": {
+                              "left": 1110.2,
+                              "top": 494,
+                              "width": 663.8,
+                              "height": 40.8
+                            },
+                            "snappedFrame": {
+                              "left": 1110,
+                              "top": 494,
+                              "width": 664,
+                              "height": 42
+                            },
+                            "children": [],
+                            "text": "Live demo sequence",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/cj6tovah",
+                              "id": "18",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.1.0.1",
+                            "kind": "text",
+                            "name": "demo-list",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 168
+                            },
+                            "frame": {
+                              "left": 1110.2,
+                              "top": 556.8,
+                              "width": 663.8,
+                              "height": 168
+                            },
+                            "snappedFrame": {
+                              "left": 1110,
+                              "top": 556,
+                              "width": 664,
+                              "height": 168
+                            },
+                            "children": [],
+                            "text": "1. Open Lesson 1\n2. Show learn card\n3. Complete a Tibetan-only check\n4. Create a History Corner task\n5. Show saved activity log",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/54zidony",
+                              "id": "19",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 22,
+                        "effectiveGap": 22,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 1110.2,
+                          "top": 494,
+                          "width": 663.8,
+                          "height": 434
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.1.1.0.0",
+                            "frame": {
+                              "left": 1110.2,
+                              "top": 494,
+                              "width": 663.8,
+                              "height": 40.8
+                            }
+                          },
+                          {
+                            "path": "0.0.1.1.0.1",
+                            "frame": {
+                              "left": 1110.2,
+                              "top": 556.8,
+                              "width": 663.8,
+                              "height": 168
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 38,
+                      "right": 38,
+                      "bottom": 38,
+                      "left": 38
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 1110.2,
+                      "top": 494,
+                      "width": 663.8,
+                      "height": 434
+                    },
+                    "element": {
+                      "aid": "sh/judg7ads",
+                      "id": "17",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "columnGap": 60,
+                "rowGap": 0,
+                "alignItems": "center",
+                "justifyItems": "stretch",
+                "contentFrame": {
+                  "left": 108,
+                  "top": 419.6,
+                  "width": 1704,
+                  "height": 582.4
+                },
+                "columns": [
+                  {
+                    "mode": "fr",
+                    "value": 1.1
+                  },
+                  {
+                    "mode": "fr",
+                    "value": 0.9
+                  }
+                ],
+                "autoRows": "auto",
+                "resolvedRows": [
+                  "auto"
+                ],
+                "columnSizes": [
+                  904.2,
+                  739.8
+                ],
+                "rowSizes": [
+                  582.4
+                ],
+                "cells": [
+                  {
+                    "path": "0.0.1.0",
+                    "column": 0,
+                    "row": 0,
+                    "columnSpan": 1,
+                    "rowSpan": 1,
+                    "cellFrame": {
+                      "left": 108,
+                      "top": 419.6,
+                      "width": 904.2,
+                      "height": 582.4
+                    }
+                  },
+                  {
+                    "path": "0.0.1.1",
+                    "column": 1,
+                    "row": 0,
+                    "columnSpan": 1,
+                    "rowSpan": 1,
+                    "cellFrame": {
+                      "left": 1072.2,
+                      "top": 419.6,
+                      "width": 739.8,
+                      "height": 582.4
+                    }
+                  }
+                ]
+              }
+            ],
+            "padding": {
+              "top": 78,
+              "right": 108,
+              "bottom": 78,
+              "left": 108
+            },
+            "gap": 42,
+            "effectiveGap": 42,
+            "justifyOffset": 0,
+            "align": "start",
+            "justify": "start",
+            "contentFrame": {
+              "left": 108,
+              "top": 78,
+              "width": 1704,
+              "height": 924
+            },
+            "items": [
+              {
+                "path": "0.0.0",
+                "frame": {
+                  "left": 108,
+                  "top": 78,
+                  "width": 1704,
+                  "height": 299.6
+                }
+              },
+              {
+                "path": "0.0.1",
+                "frame": {
+                  "left": 108,
+                  "top": 419.6,
+                  "width": 1704,
+                  "height": 582.4
+                }
+              }
+            ]
+          }
+        ],
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "align": "start",
+        "justify": "start",
+        "contentFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "element": {
+          "aid": "sh/ixczed8v",
+          "id": "1",
+          "kind": "shape"
+        }
+      }
+    }
+  ]
+}

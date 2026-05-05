@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tibetan Kids Learning</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="path-panel">
+      <div class="brand-block">
+        <img
+          class="brand-logo"
+          src="assets/brand-logo.png"
+          alt="Tibetan Kids Learning. Learn first. Check after."
+        >
+      </div>
+
+      <section class="path-card">
+        <div class="path-card-head">
+          <h2>Lesson Path</h2>
+          <span id="lessonCount" class="mini-pill"></span>
+        </div>
+        <div id="lessonPath" class="lesson-path"></div>
+      </section>
+    </aside>
+
+    <main class="lesson-panel">
+      <header class="topbar">
+        <div class="stat-pill">
+          <span class="stat-label heart-icon" aria-label="Hearts">&hearts;</span>
+          <strong id="heartsValue">3</strong>
+        </div>
+        <div class="progress-wrap" aria-label="Lesson progress">
+          <div class="progress-track">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+          <span id="progressText" class="progress-text">0 / 0</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-label star-icon" aria-label="Stars">&starf;</span>
+          <strong id="xpValue">0</strong>
+        </div>
+      </header>
+
+      <nav class="panel-tabs" aria-label="Learning sections">
+        <button id="lessonTabBtn" class="panel-tab active" type="button" aria-selected="true">
+          Active Lesson
+        </button>
+        <button id="historyTabBtn" class="panel-tab" type="button" aria-selected="false">
+          History Corner
+        </button>
+        <button id="soundCheckTabBtn" class="panel-tab" type="button" aria-selected="false">
+          Sound Check
+        </button>
+      </nav>
+
+      <section id="lessonPanel" class="board">
+        <div class="board-head">
+          <div>
+            <p class="eyebrow">Active lesson</p>
+            <h2 id="lessonTitle">Choose a lesson</h2>
+            <p id="lessonSubtitle" class="board-copy">
+              Start on the left. The app teaches first and checks after.
+            </p>
+          </div>
+          <button id="restartLessonBtn" class="secondary-btn" type="button">Restart lesson</button>
+        </div>
+
+        <div id="exerciseCard" class="exercise-card empty-state">
+          <h3>Pick a lesson to begin.</h3>
+          <p>The child sees the words before the quiz appears.</p>
+        </div>
+
+        <div id="feedbackBar" class="feedback-bar" hidden></div>
+      </section>
+
+      <section id="historyPanel" class="history-board" hidden>
+        <div class="history-head">
+          <div>
+            <p class="eyebrow">History Corner</p>
+            <h2>Tibet facts for curious kids</h2>
+          </div>
+          <button id="generateHistoryBtn" class="primary-btn" type="button">Surprise fact</button>
+        </div>
+
+        <div id="historyCard" class="history-card">
+          <p class="history-placeholder">Pick a Tibet fact card to learn something fun.</p>
+        </div>
+      </section>
+
+      <section id="soundCheckPanel" class="sound-check-board" hidden>
+        <div class="sound-check-head">
+          <div>
+            <p class="eyebrow">Alphabet Sound Check</p>
+            <h2>Play every Tibetan letter</h2>
+            <p class="board-copy">
+              Use this board to check the master recording slices one letter at a time.
+            </p>
+          </div>
+        </div>
+
+        <div id="soundCheckGrid" class="sound-check-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="data/lessons.js"></script>
+  <script src="js/app-core.js"></script>
+  <script src="js/app-elements.js"></script>
+  <script src="js/app-utils.js"></script>
+  <script src="js/app-text.js"></script>
+  <script src="js/app-api.js"></script>
+  <script src="js/app-alphabet-audio.js"></script>
+  <script src="js/app-audio.js"></script>
+  <script src="js/app-sound-check.js"></script>
+  <script src="js/app-lesson.js"></script>
+  <script src="js/app-history.js"></script>
+  <script src="js/app-main.js"></script>
+</body>
+</html>

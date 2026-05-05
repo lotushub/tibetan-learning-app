@@ -1,0 +1,2508 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/auw4qu",
+    "id": "auw4qu",
+    "slide": 4,
+    "layoutId": "711b9c8e-d964-4399-a9eb-24e6090711a2",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "506230ae-ce0f-4811-a0e9-b0151921f7ae",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "711b9c8e-d964-4399-a9eb-24e6090711a2",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "506230ae-ce0f-4811-a0e9-b0151921f7ae",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "506230ae-ce0f-4811-a0e9-b0151921f7ae",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nyd0z610",
+      "id": "1",
+      "name": "slide-bg",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cj6tovah",
+      "id": "2",
+      "name": "kicker",
+      "bbox": [
+        96,
+        72,
+        1728,
+        22
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "THE LEARNING LOOP",
+      "textPreview": "THE LEARNING LOOP",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "THE LEARNING LOOP"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "THE LEARNING LOOP",
+          "runs": [
+            {
+              "index": 1,
+              "text": "THE LEARNING LOOP",
+              "fontSize": 18,
+              "color": "#2F7F16",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/54zidony",
+      "id": "3",
+      "name": "slide-title",
+      "bbox": [
+        96,
+        108,
+        766,
+        158
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.1"
+      },
+      "geometry": "rect",
+      "text": "The app keeps each step short.",
+      "textPreview": "The app keeps each step short.",
+      "resolvedFontSize": 60,
+      "resolvedTextStyle": {
+        "fontSize": 60,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The app keeps each step"
+          },
+          {
+            "index": 2,
+            "text": "short."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The app keeps each step short.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The app keeps each step short.",
+              "fontSize": 60,
+              "color": "#203321",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/upwb2hwf",
+      "id": "4",
+      "name": "slide-subtitle",
+      "bbox": [
+        96,
+        280,
+        804,
+        92
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.2"
+      },
+      "geometry": "rect",
+      "text": "That makes the experience easier for children and easier to demo.",
+      "textPreview": "That makes the experience easier for children and easier to demo.",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "That makes the experience easier for children and easier to"
+          },
+          {
+            "index": 2,
+            "text": "demo."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "That makes the experience easier for children and easier to demo.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "That makes the experience easier for children and easier to demo.",
+              "fontSize": 30,
+              "color": "#62745F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nap4r65w",
+      "id": "5",
+      "name": "loop-step-1",
+      "bbox": [
+        197,
+        506,
+        320,
+        400
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#F3F9E7",
+      "lineColor": "#58CC02",
+      "lineWidth": 4
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cvixczed",
+      "id": "6",
+      "name": "loop-step-title-1",
+      "bbox": [
+        228,
+        540,
+        260,
+        54
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "Learn",
+      "textPreview": "Learn",
+      "resolvedFontSize": 44,
+      "resolvedTextStyle": {
+        "fontSize": 44,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Learn"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Learn",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Learn",
+              "fontSize": 44,
+              "color": "#203321",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5gbq1ory",
+      "id": "7",
+      "name": "loop-rule-1",
+      "bbox": [
+        228,
+        610,
+        88,
+        8
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#58CC02",
+      "lineColor": "#58CC02",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u18jqh0f",
+      "id": "8",
+      "name": "loop-step-copy-1",
+      "bbox": [
+        228,
+        636,
+        260,
+        88
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.0.2"
+      },
+      "geometry": "rect",
+      "text": "Letters, sounds, and meanings appear before any quiz.",
+      "textPreview": "Letters, sounds, and meanings appear before any quiz.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Letters, sounds, and"
+          },
+          {
+            "index": 2,
+            "text": "meanings appear before"
+          },
+          {
+            "index": 3,
+            "text": "any quiz."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Letters, sounds, and meanings appear before any quiz.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Letters, sounds, and meanings appear before any quiz.",
+              "fontSize": 24,
+              "color": "#62745F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jm1cfa9w",
+      "id": "9",
+      "name": "loop-arrow-1",
+      "bbox": [
+        538,
+        686,
+        42,
+        40
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.1"
+      },
+      "geometry": "rect",
+      "text": "->",
+      "textPreview": "->",
+      "resolvedFontSize": 32,
+      "resolvedTextStyle": {
+        "fontSize": 32,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "->"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "->",
+          "runs": [
+            {
+              "index": 1,
+              "text": "->",
+              "fontSize": 32,
+              "color": "#2F7F16",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/b6xkf6dc",
+      "id": "10",
+      "name": "loop-step-2",
+      "bbox": [
+        599,
+        506,
+        320,
+        400
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.2"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#FFF9DE",
+      "lineColor": "#1CB0F6",
+      "lineWidth": 4
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/il0rqd4v",
+      "id": "11",
+      "name": "loop-step-title-2",
+      "bbox": [
+        630,
+        540,
+        260,
+        54
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.2.0.0"
+      },
+      "geometry": "rect",
+      "text": "Check",
+      "textPreview": "Check",
+      "resolvedFontSize": 44,
+      "resolvedTextStyle": {
+        "fontSize": 44,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Check"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Check",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Check",
+              "fontSize": 44,
+              "color": "#203321",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tcj6tova",
+      "id": "12",
+      "name": "loop-rule-2",
+      "bbox": [
+        630,
+        610,
+        88,
+        8
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.2.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#1CB0F6",
+      "lineColor": "#1CB0F6",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0rqd4vmt",
+      "id": "13",
+      "name": "loop-step-copy-2",
+      "bbox": [
+        630,
+        636,
+        260,
+        58
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.2.0.2"
+      },
+      "geometry": "rect",
+      "text": "Short questions ask for recall right away.",
+      "textPreview": "Short questions ask for recall right away.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Short questions ask for"
+          },
+          {
+            "index": 2,
+            "text": "recall right away."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Short questions ask for recall right away.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Short questions ask for recall right away.",
+              "fontSize": 24,
+              "color": "#62745F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/byhgn29g",
+      "id": "14",
+      "name": "loop-arrow-2",
+      "bbox": [
+        940,
+        686,
+        42,
+        40
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.3"
+      },
+      "geometry": "rect",
+      "text": "->",
+      "textPreview": "->",
+      "resolvedFontSize": 32,
+      "resolvedTextStyle": {
+        "fontSize": 32,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "->"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "->",
+          "runs": [
+            {
+              "index": 1,
+              "text": "->",
+              "fontSize": 32,
+              "color": "#2F7F16",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/idonyd0z",
+      "id": "15",
+      "name": "loop-step-3",
+      "bbox": [
+        1001,
+        506,
+        320,
+        400
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.4"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#F3F9E7",
+      "lineColor": "#FFD54F",
+      "lineWidth": 4
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t47y1kre",
+      "id": "16",
+      "name": "loop-step-title-3",
+      "bbox": [
+        1032,
+        540,
+        260,
+        54
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.4.0.0"
+      },
+      "geometry": "rect",
+      "text": "Play",
+      "textPreview": "Play",
+      "resolvedFontSize": 44,
+      "resolvedTextStyle": {
+        "fontSize": 44,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Play"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Play",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Play",
+              "fontSize": 44,
+              "color": "#203321",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0je9cvix",
+      "id": "17",
+      "name": "loop-rule-3",
+      "bbox": [
+        1032,
+        610,
+        88,
+        8
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.4.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFD54F",
+      "lineColor": "#FFD54F",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bulwval8",
+      "id": "18",
+      "name": "loop-step-copy-3",
+      "bbox": [
+        1032,
+        636,
+        260,
+        88
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.4.0.2"
+      },
+      "geometry": "rect",
+      "text": "Balloon pop and feedback make the check feel like a game.",
+      "textPreview": "Balloon pop and feedback make the check feel like a game.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Balloon pop and feedback"
+          },
+          {
+            "index": 2,
+            "text": "make the check feel like a"
+          },
+          {
+            "index": 3,
+            "text": "game."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Balloon pop and feedback make the check feel like a game.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Balloon pop and feedback make the check feel like a game.",
+              "fontSize": 24,
+              "color": "#62745F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i9s36hcr",
+      "id": "19",
+      "name": "loop-arrow-3",
+      "bbox": [
+        1342,
+        686,
+        42,
+        40
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.5"
+      },
+      "geometry": "rect",
+      "text": "->",
+      "textPreview": "->",
+      "resolvedFontSize": 32,
+      "resolvedTextStyle": {
+        "fontSize": 32,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "->"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "->",
+          "runs": [
+            {
+              "index": 1,
+              "text": "->",
+              "fontSize": 32,
+              "color": "#2F7F16",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6xkf6dcb",
+      "id": "20",
+      "name": "loop-step-4",
+      "bbox": [
+        1403,
+        506,
+        320,
+        400
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.6"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#FFF9DE",
+      "lineColor": "#FF6F61",
+      "lineWidth": 4
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zed8v6ps",
+      "id": "21",
+      "name": "loop-step-title-4",
+      "bbox": [
+        1434,
+        540,
+        260,
+        54
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.6.0.0"
+      },
+      "geometry": "rect",
+      "text": "Progress",
+      "textPreview": "Progress",
+      "resolvedFontSize": 44,
+      "resolvedTextStyle": {
+        "fontSize": 44,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Progress"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Progress",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Progress",
+              "fontSize": 44,
+              "color": "#203321",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/oza1gvy9",
+      "id": "22",
+      "name": "loop-rule-4",
+      "bbox": [
+        1434,
+        610,
+        88,
+        8
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.6.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FF6F61",
+      "lineColor": "#FF6F61",
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hk3q5o7q",
+      "id": "23",
+      "name": "loop-step-copy-4",
+      "bbox": [
+        1434,
+        636,
+        260,
+        88
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.6.0.2"
+      },
+      "geometry": "rect",
+      "text": "Hearts, stars, and lesson unlocking create momentum.",
+      "textPreview": "Hearts, stars, and lesson unlocking create momentum.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Hearts, stars, and lesson"
+          },
+          {
+            "index": 2,
+            "text": "unlocking create"
+          },
+          {
+            "index": 3,
+            "text": "momentum."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Hearts, stars, and lesson unlocking create momentum.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Hearts, stars, and lesson unlocking create momentum.",
+              "fontSize": 24,
+              "color": "#62745F"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": [
+    {
+      "index": 1,
+      "frame": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "baseUnit": 8,
+      "root": {
+        "path": "0",
+        "kind": "panel",
+        "name": "slide-bg",
+        "requestedSize": {
+          "width": {
+            "mode": "fill",
+            "value": 1
+          },
+          "height": {
+            "mode": "fill",
+            "value": 1
+          }
+        },
+        "intrinsicSize": {
+          "width": 0,
+          "height": 0
+        },
+        "frame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "snappedFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "children": [
+          {
+            "path": "0.0",
+            "kind": "column",
+            "name": "slide-root",
+            "requestedSize": {
+              "width": {
+                "mode": "fill",
+                "value": 1
+              },
+              "height": {
+                "mode": "fill",
+                "value": 1
+              }
+            },
+            "intrinsicSize": {
+              "width": 192,
+              "height": 477.6
+            },
+            "frame": {
+              "left": 0,
+              "top": 0,
+              "width": 1920,
+              "height": 1080
+            },
+            "children": [
+              {
+                "path": "0.0.0",
+                "kind": "column",
+                "name": "title-stack",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 804.21,
+                  "height": 299.6
+                },
+                "frame": {
+                  "left": 96,
+                  "top": 72,
+                  "width": 1728,
+                  "height": 299.6
+                },
+                "children": [
+                  {
+                    "path": "0.0.0.0",
+                    "kind": "text",
+                    "name": "kicker",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 21.6
+                    },
+                    "frame": {
+                      "left": 96,
+                      "top": 72,
+                      "width": 1728,
+                      "height": 21.6
+                    },
+                    "snappedFrame": {
+                      "left": 96,
+                      "top": 72,
+                      "width": 1728,
+                      "height": 22
+                    },
+                    "children": [],
+                    "text": "THE LEARNING LOOP",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/cj6tovah",
+                      "id": "2",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "kind": "text",
+                    "name": "slide-title",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 1480
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 158
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 766.73,
+                      "height": 158
+                    },
+                    "frame": {
+                      "left": 96,
+                      "top": 107.6,
+                      "width": 766.73,
+                      "height": 158
+                    },
+                    "snappedFrame": {
+                      "left": 96,
+                      "top": 108,
+                      "width": 766,
+                      "height": 158
+                    },
+                    "children": [],
+                    "text": "The app keeps each step short.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/54zidony",
+                      "id": "3",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.2",
+                    "kind": "text",
+                    "name": "slide-subtitle",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 1240
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 92
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 804.21,
+                      "height": 92
+                    },
+                    "frame": {
+                      "left": 96,
+                      "top": 279.6,
+                      "width": 804.21,
+                      "height": 92
+                    },
+                    "snappedFrame": {
+                      "left": 96,
+                      "top": 280,
+                      "width": 804,
+                      "height": 92
+                    },
+                    "children": [],
+                    "text": "That makes the experience easier for children and easier to demo.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/upwb2hwf",
+                      "id": "4",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 14,
+                "effectiveGap": 14,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 96,
+                  "top": 72,
+                  "width": 1728,
+                  "height": 299.6
+                },
+                "items": [
+                  {
+                    "path": "0.0.0.0",
+                    "frame": {
+                      "left": 96,
+                      "top": 72,
+                      "width": 1728,
+                      "height": 21.6
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "frame": {
+                      "left": 96,
+                      "top": 107.6,
+                      "width": 766.73,
+                      "height": 158
+                    }
+                  },
+                  {
+                    "path": "0.0.0.2",
+                    "frame": {
+                      "left": 96,
+                      "top": 279.6,
+                      "width": 804.21,
+                      "height": 92
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.1",
+                "kind": "row",
+                "name": "loop-row",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 1526,
+                  "height": 400
+                },
+                "frame": {
+                  "left": 96,
+                  "top": 405.6,
+                  "width": 1728,
+                  "height": 602.4
+                },
+                "children": [
+                  {
+                    "path": "0.0.1.0",
+                    "kind": "panel",
+                    "name": "loop-step-1",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fixed",
+                        "value": 320
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 400
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 60,
+                      "height": 68
+                    },
+                    "frame": {
+                      "left": 197,
+                      "top": 506,
+                      "width": 320,
+                      "height": 400
+                    },
+                    "snappedFrame": {
+                      "left": 197,
+                      "top": 506,
+                      "width": 320,
+                      "height": 400
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.1.0.0",
+                        "kind": "column",
+                        "name": "loop-step-col-1",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 125.6
+                        },
+                        "frame": {
+                          "left": 227,
+                          "top": 540,
+                          "width": 260,
+                          "height": 332
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.1.0.0.0",
+                            "kind": "text",
+                            "name": "loop-step-title-1",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 52.8
+                            },
+                            "frame": {
+                              "left": 227,
+                              "top": 540,
+                              "width": 260,
+                              "height": 52.8
+                            },
+                            "snappedFrame": {
+                              "left": 228,
+                              "top": 540,
+                              "width": 260,
+                              "height": 54
+                            },
+                            "children": [],
+                            "text": "Learn",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/cvixczed",
+                              "id": "6",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.0.1",
+                            "kind": "rule",
+                            "name": "loop-rule-1",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 8
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 8
+                            },
+                            "frame": {
+                              "left": 227,
+                              "top": 610.8,
+                              "width": 88,
+                              "height": 8
+                            },
+                            "snappedFrame": {
+                              "left": 228,
+                              "top": 610,
+                              "width": 88,
+                              "height": 8
+                            },
+                            "children": [],
+                            "weight": 8,
+                            "element": {
+                              "aid": "sh/5gbq1ory",
+                              "id": "7",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.0.2",
+                            "kind": "text",
+                            "name": "loop-step-copy-1",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 227,
+                              "top": 636.8,
+                              "width": 260,
+                              "height": 86.4
+                            },
+                            "snappedFrame": {
+                              "left": 228,
+                              "top": 636,
+                              "width": 260,
+                              "height": 88
+                            },
+                            "children": [],
+                            "text": "Letters, sounds, and meanings appear before any quiz.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/u18jqh0f",
+                              "id": "8",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 18,
+                        "effectiveGap": 18,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 227,
+                          "top": 540,
+                          "width": 260,
+                          "height": 332
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.1.0.0.0",
+                            "frame": {
+                              "left": 227,
+                              "top": 540,
+                              "width": 260,
+                              "height": 52.8
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.0.1",
+                            "frame": {
+                              "left": 227,
+                              "top": 610.8,
+                              "width": 88,
+                              "height": 8
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.0.2",
+                            "frame": {
+                              "left": 227,
+                              "top": 636.8,
+                              "width": 260,
+                              "height": 86.4
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 34,
+                      "right": 30,
+                      "bottom": 34,
+                      "left": 30
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 227,
+                      "top": 540,
+                      "width": 260,
+                      "height": 332
+                    },
+                    "element": {
+                      "aid": "sh/nap4r65w",
+                      "id": "5",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.1.1",
+                    "kind": "text",
+                    "name": "loop-arrow-1",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fixed",
+                        "value": 42
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 42,
+                      "height": 38.4
+                    },
+                    "frame": {
+                      "left": 537,
+                      "top": 686,
+                      "width": 42,
+                      "height": 40
+                    },
+                    "snappedFrame": {
+                      "left": 538,
+                      "top": 686,
+                      "width": 42,
+                      "height": 40
+                    },
+                    "children": [],
+                    "text": "->",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/jm1cfa9w",
+                      "id": "9",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.1.2",
+                    "kind": "panel",
+                    "name": "loop-step-2",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fixed",
+                        "value": 320
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 400
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 60,
+                      "height": 68
+                    },
+                    "frame": {
+                      "left": 599,
+                      "top": 506,
+                      "width": 320,
+                      "height": 400
+                    },
+                    "snappedFrame": {
+                      "left": 599,
+                      "top": 506,
+                      "width": 320,
+                      "height": 400
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.1.2.0",
+                        "kind": "column",
+                        "name": "loop-step-col-2",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 125.6
+                        },
+                        "frame": {
+                          "left": 629,
+                          "top": 540,
+                          "width": 260,
+                          "height": 332
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.1.2.0.0",
+                            "kind": "text",
+                            "name": "loop-step-title-2",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 52.8
+                            },
+                            "frame": {
+                              "left": 629,
+                              "top": 540,
+                              "width": 260,
+                              "height": 52.8
+                            },
+                            "snappedFrame": {
+                              "left": 630,
+                              "top": 540,
+                              "width": 260,
+                              "height": 54
+                            },
+                            "children": [],
+                            "text": "Check",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/il0rqd4v",
+                              "id": "11",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.2.0.1",
+                            "kind": "rule",
+                            "name": "loop-rule-2",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 8
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 8
+                            },
+                            "frame": {
+                              "left": 629,
+                              "top": 610.8,
+                              "width": 88,
+                              "height": 8
+                            },
+                            "snappedFrame": {
+                              "left": 630,
+                              "top": 610,
+                              "width": 88,
+                              "height": 8
+                            },
+                            "children": [],
+                            "weight": 8,
+                            "element": {
+                              "aid": "sh/tcj6tova",
+                              "id": "12",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.2.0.2",
+                            "kind": "text",
+                            "name": "loop-step-copy-2",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 629,
+                              "top": 636.8,
+                              "width": 260,
+                              "height": 57.6
+                            },
+                            "snappedFrame": {
+                              "left": 630,
+                              "top": 636,
+                              "width": 260,
+                              "height": 58
+                            },
+                            "children": [],
+                            "text": "Short questions ask for recall right away.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/0rqd4vmt",
+                              "id": "13",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 18,
+                        "effectiveGap": 18,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 629,
+                          "top": 540,
+                          "width": 260,
+                          "height": 332
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.1.2.0.0",
+                            "frame": {
+                              "left": 629,
+                              "top": 540,
+                              "width": 260,
+                              "height": 52.8
+                            }
+                          },
+                          {
+                            "path": "0.0.1.2.0.1",
+                            "frame": {
+                              "left": 629,
+                              "top": 610.8,
+                              "width": 88,
+                              "height": 8
+                            }
+                          },
+                          {
+                            "path": "0.0.1.2.0.2",
+                            "frame": {
+                              "left": 629,
+                              "top": 636.8,
+                              "width": 260,
+                              "height": 57.6
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 34,
+                      "right": 30,
+                      "bottom": 34,
+                      "left": 30
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 629,
+                      "top": 540,
+                      "width": 260,
+                      "height": 332
+                    },
+                    "element": {
+                      "aid": "sh/b6xkf6dc",
+                      "id": "10",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.1.3",
+                    "kind": "text",
+                    "name": "loop-arrow-2",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fixed",
+                        "value": 42
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 42,
+                      "height": 38.4
+                    },
+                    "frame": {
+                      "left": 939,
+                      "top": 686,
+                      "width": 42,
+                      "height": 40
+                    },
+                    "snappedFrame": {
+                      "left": 940,
+                      "top": 686,
+                      "width": 42,
+                      "height": 40
+                    },
+                    "children": [],
+                    "text": "->",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/byhgn29g",
+                      "id": "14",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.1.4",
+                    "kind": "panel",
+                    "name": "loop-step-3",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fixed",
+                        "value": 320
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 400
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 60,
+                      "height": 68
+                    },
+                    "frame": {
+                      "left": 1001,
+                      "top": 506,
+                      "width": 320,
+                      "height": 400
+                    },
+                    "snappedFrame": {
+                      "left": 1001,
+                      "top": 506,
+                      "width": 320,
+                      "height": 400
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.1.4.0",
+                        "kind": "column",
+                        "name": "loop-step-col-3",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 125.6
+                        },
+                        "frame": {
+                          "left": 1031,
+                          "top": 540,
+                          "width": 260,
+                          "height": 332
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.1.4.0.0",
+                            "kind": "text",
+                            "name": "loop-step-title-3",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 52.8
+                            },
+                            "frame": {
+                              "left": 1031,
+                              "top": 540,
+                              "width": 260,
+                              "height": 52.8
+                            },
+                            "snappedFrame": {
+                              "left": 1032,
+                              "top": 540,
+                              "width": 260,
+                              "height": 54
+                            },
+                            "children": [],
+                            "text": "Play",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/t47y1kre",
+                              "id": "16",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.4.0.1",
+                            "kind": "rule",
+                            "name": "loop-rule-3",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 8
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 8
+                            },
+                            "frame": {
+                              "left": 1031,
+                              "top": 610.8,
+                              "width": 88,
+                              "height": 8
+                            },
+                            "snappedFrame": {
+                              "left": 1032,
+                              "top": 610,
+                              "width": 88,
+                              "height": 8
+                            },
+                            "children": [],
+                            "weight": 8,
+                            "element": {
+                              "aid": "sh/0je9cvix",
+                              "id": "17",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.4.0.2",
+                            "kind": "text",
+                            "name": "loop-step-copy-3",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 1031,
+                              "top": 636.8,
+                              "width": 260,
+                              "height": 86.4
+                            },
+                            "snappedFrame": {
+                              "left": 1032,
+                              "top": 636,
+                              "width": 260,
+                              "height": 88
+                            },
+                            "children": [],
+                            "text": "Balloon pop and feedback make the check feel like a game.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/bulwval8",
+                              "id": "18",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 18,
+                        "effectiveGap": 18,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 1031,
+                          "top": 540,
+                          "width": 260,
+                          "height": 332
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.1.4.0.0",
+                            "frame": {
+                              "left": 1031,
+                              "top": 540,
+                              "width": 260,
+                              "height": 52.8
+                            }
+                          },
+                          {
+                            "path": "0.0.1.4.0.1",
+                            "frame": {
+                              "left": 1031,
+                              "top": 610.8,
+                              "width": 88,
+                              "height": 8
+                            }
+                          },
+                          {
+                            "path": "0.0.1.4.0.2",
+                            "frame": {
+                              "left": 1031,
+                              "top": 636.8,
+                              "width": 260,
+                              "height": 86.4
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 34,
+                      "right": 30,
+                      "bottom": 34,
+                      "left": 30
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 1031,
+                      "top": 540,
+                      "width": 260,
+                      "height": 332
+                    },
+                    "element": {
+                      "aid": "sh/idonyd0z",
+                      "id": "15",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.1.5",
+                    "kind": "text",
+                    "name": "loop-arrow-3",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fixed",
+                        "value": 42
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 42,
+                      "height": 38.4
+                    },
+                    "frame": {
+                      "left": 1341,
+                      "top": 686,
+                      "width": 42,
+                      "height": 40
+                    },
+                    "snappedFrame": {
+                      "left": 1342,
+                      "top": 686,
+                      "width": 42,
+                      "height": 40
+                    },
+                    "children": [],
+                    "text": "->",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/i9s36hcr",
+                      "id": "19",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.1.6",
+                    "kind": "panel",
+                    "name": "loop-step-4",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fixed",
+                        "value": 320
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 400
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 60,
+                      "height": 68
+                    },
+                    "frame": {
+                      "left": 1403,
+                      "top": 506,
+                      "width": 320,
+                      "height": 400
+                    },
+                    "snappedFrame": {
+                      "left": 1403,
+                      "top": 506,
+                      "width": 320,
+                      "height": 400
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.1.6.0",
+                        "kind": "column",
+                        "name": "loop-step-col-4",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 125.6
+                        },
+                        "frame": {
+                          "left": 1433,
+                          "top": 540,
+                          "width": 260,
+                          "height": 332
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.1.6.0.0",
+                            "kind": "text",
+                            "name": "loop-step-title-4",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 52.8
+                            },
+                            "frame": {
+                              "left": 1433,
+                              "top": 540,
+                              "width": 260,
+                              "height": 52.8
+                            },
+                            "snappedFrame": {
+                              "left": 1434,
+                              "top": 540,
+                              "width": 260,
+                              "height": 54
+                            },
+                            "children": [],
+                            "text": "Progress",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/zed8v6ps",
+                              "id": "21",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.6.0.1",
+                            "kind": "rule",
+                            "name": "loop-rule-4",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 8
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 8
+                            },
+                            "frame": {
+                              "left": 1433,
+                              "top": 610.8,
+                              "width": 88,
+                              "height": 8
+                            },
+                            "snappedFrame": {
+                              "left": 1434,
+                              "top": 610,
+                              "width": 88,
+                              "height": 8
+                            },
+                            "children": [],
+                            "weight": 8,
+                            "element": {
+                              "aid": "sh/oza1gvy9",
+                              "id": "22",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.6.0.2",
+                            "kind": "text",
+                            "name": "loop-step-copy-4",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 1433,
+                              "top": 636.8,
+                              "width": 260,
+                              "height": 86.4
+                            },
+                            "snappedFrame": {
+                              "left": 1434,
+                              "top": 636,
+                              "width": 260,
+                              "height": 88
+                            },
+                            "children": [],
+                            "text": "Hearts, stars, and lesson unlocking create momentum.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/hk3q5o7q",
+                              "id": "23",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 18,
+                        "effectiveGap": 18,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 1433,
+                          "top": 540,
+                          "width": 260,
+                          "height": 332
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.1.6.0.0",
+                            "frame": {
+                              "left": 1433,
+                              "top": 540,
+                              "width": 260,
+                              "height": 52.8
+                            }
+                          },
+                          {
+                            "path": "0.0.1.6.0.1",
+                            "frame": {
+                              "left": 1433,
+                              "top": 610.8,
+                              "width": 88,
+                              "height": 8
+                            }
+                          },
+                          {
+                            "path": "0.0.1.6.0.2",
+                            "frame": {
+                              "left": 1433,
+                              "top": 636.8,
+                              "width": 260,
+                              "height": 86.4
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 34,
+                      "right": 30,
+                      "bottom": 34,
+                      "left": 30
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 1433,
+                      "top": 540,
+                      "width": 260,
+                      "height": 332
+                    },
+                    "element": {
+                      "aid": "sh/6xkf6dcb",
+                      "id": "20",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 20,
+                "effectiveGap": 20,
+                "justifyOffset": 101,
+                "align": "center",
+                "justify": "center",
+                "contentFrame": {
+                  "left": 96,
+                  "top": 405.6,
+                  "width": 1728,
+                  "height": 602.4
+                },
+                "items": [
+                  {
+                    "path": "0.0.1.0",
+                    "frame": {
+                      "left": 197,
+                      "top": 506,
+                      "width": 320,
+                      "height": 400
+                    }
+                  },
+                  {
+                    "path": "0.0.1.1",
+                    "frame": {
+                      "left": 537,
+                      "top": 686,
+                      "width": 42,
+                      "height": 40
+                    }
+                  },
+                  {
+                    "path": "0.0.1.2",
+                    "frame": {
+                      "left": 599,
+                      "top": 506,
+                      "width": 320,
+                      "height": 400
+                    }
+                  },
+                  {
+                    "path": "0.0.1.3",
+                    "frame": {
+                      "left": 939,
+                      "top": 686,
+                      "width": 42,
+                      "height": 40
+                    }
+                  },
+                  {
+                    "path": "0.0.1.4",
+                    "frame": {
+                      "left": 1001,
+                      "top": 506,
+                      "width": 320,
+                      "height": 400
+                    }
+                  },
+                  {
+                    "path": "0.0.1.5",
+                    "frame": {
+                      "left": 1341,
+                      "top": 686,
+                      "width": 42,
+                      "height": 40
+                    }
+                  },
+                  {
+                    "path": "0.0.1.6",
+                    "frame": {
+                      "left": 1403,
+                      "top": 506,
+                      "width": 320,
+                      "height": 400
+                    }
+                  }
+                ]
+              }
+            ],
+            "padding": {
+              "top": 72,
+              "right": 96,
+              "bottom": 72,
+              "left": 96
+            },
+            "gap": 34,
+            "effectiveGap": 34,
+            "justifyOffset": 0,
+            "align": "start",
+            "justify": "start",
+            "contentFrame": {
+              "left": 96,
+              "top": 72,
+              "width": 1728,
+              "height": 936
+            },
+            "items": [
+              {
+                "path": "0.0.0",
+                "frame": {
+                  "left": 96,
+                  "top": 72,
+                  "width": 1728,
+                  "height": 299.6
+                }
+              },
+              {
+                "path": "0.0.1",
+                "frame": {
+                  "left": 96,
+                  "top": 405.6,
+                  "width": 1728,
+                  "height": 602.4
+                }
+              }
+            ]
+          }
+        ],
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "align": "start",
+        "justify": "start",
+        "contentFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "element": {
+          "aid": "sh/nyd0z610",
+          "id": "1",
+          "kind": "shape"
+        }
+      }
+    }
+  ]
+}

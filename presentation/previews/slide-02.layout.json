@@ -1,0 +1,2272 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/qwmv6u",
+    "id": "qwmv6u",
+    "slide": 2,
+    "layoutId": "711b9c8e-d964-4399-a9eb-24e6090711a2",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "506230ae-ce0f-4811-a0e9-b0151921f7ae",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "711b9c8e-d964-4399-a9eb-24e6090711a2",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "506230ae-ce0f-4811-a0e9-b0151921f7ae",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "506230ae-ce0f-4811-a0e9-b0151921f7ae",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/47y1kre1",
+      "id": "1",
+      "name": "slide-bg",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0"
+      },
+      "geometry": "rect",
+      "fillColor": "#F3F9E7"
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bm58z25k",
+      "id": "2",
+      "name": "kicker",
+      "bbox": [
+        96,
+        72,
+        1728,
+        22
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "THE PROBLEM",
+      "textPreview": "THE PROBLEM",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "THE PROBLEM"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "THE PROBLEM",
+          "runs": [
+            {
+              "index": 1,
+              "text": "THE PROBLEM",
+              "fontSize": 18,
+              "color": "#2F7F16",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m1cfa9w3",
+      "id": "3",
+      "name": "slide-title",
+      "bbox": [
+        96,
+        108,
+        1394,
+        158
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.1"
+      },
+      "geometry": "rect",
+      "text": "Beginner Tibetan learning tools are often too serious for kids.",
+      "textPreview": "Beginner Tibetan learning tools are often too serious for kids.",
+      "resolvedFontSize": 60,
+      "resolvedTextStyle": {
+        "fontSize": 60,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Beginner Tibetan learning tools are often too serious"
+          },
+          {
+            "index": 2,
+            "text": "for kids."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Beginner Tibetan learning tools are often too serious for kids.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Beginner Tibetan learning tools are often too serious for kids.",
+              "fontSize": 60,
+              "color": "#203321",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tgfmlkjm",
+      "id": "4",
+      "name": "slide-subtitle",
+      "bbox": [
+        96,
+        280,
+        1190,
+        92
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.2"
+      },
+      "geometry": "rect",
+      "text": "For diaspora families and community teachers, the first step needs to feel welcoming, guided, and repeatable.",
+      "textPreview": "For diaspora families and community teachers, the first step needs to feel welcoming, guided, and repeatable.",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "For diaspora families and community teachers, the first step needs to feel welcoming, guided, and"
+          },
+          {
+            "index": 2,
+            "text": "repeatable."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "For diaspora families and community teachers, the first step needs to feel welcoming, guided, and repeatable.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "For diaspora families and community teachers, the first step needs to feel welcoming, guided, and repeatable.",
+              "fontSize": 30,
+              "color": "#62745F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4vmtwra5",
+      "id": "5",
+      "name": "beat-dot-1",
+      "bbox": [
+        96,
+        544,
+        88,
+        88
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.0.0"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#FF6F61"
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bat47y1k",
+      "id": "6",
+      "name": "beat-num-1",
+      "bbox": [
+        132,
+        568,
+        16,
+        40
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "1",
+      "textPreview": "1",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1",
+              "fontSize": 34,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mp0bi9s3",
+      "id": "7",
+      "name": "beat-label-1",
+      "bbox": [
+        210,
+        550,
+        1070,
+        42
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.0.1.0"
+      },
+      "geometry": "rect",
+      "text": "Too academic",
+      "textPreview": "Too academic",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Too academic"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Too academic",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Too academic",
+              "fontSize": 34,
+              "color": "#203321",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t83itgfm",
+      "id": "8",
+      "name": "beat-text-1",
+      "bbox": [
+        210,
+        598,
+        562,
+        26
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.0.1.1"
+      },
+      "geometry": "rect",
+      "text": "Many resources assume older learners or classroom-style reading.",
+      "textPreview": "Many resources assume older learners or classroom-style reading.",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "fontSize": 21,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Many resources assume older learners or classroom-style"
+          },
+          {
+            "index": 2,
+            "text": "reading."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Many resources assume older learners or classroom-style reading.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Many resources assume older learners or classroom-style reading.",
+              "fontSize": 21,
+              "color": "#62745F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4nap4r65",
+      "id": "9",
+      "name": "beat-dot-2",
+      "bbox": [
+        96,
+        662,
+        88,
+        88
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.1.0"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#1CB0F6"
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u9knih4b",
+      "id": "10",
+      "name": "beat-num-2",
+      "bbox": [
+        132,
+        686,
+        16,
+        40
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.1.0.0"
+      },
+      "geometry": "rect",
+      "text": "2",
+      "textPreview": "2",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "2"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2",
+          "runs": [
+            {
+              "index": 1,
+              "text": "2",
+              "fontSize": 34,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/judg7ads",
+      "id": "11",
+      "name": "beat-label-2",
+      "bbox": [
+        210,
+        656,
+        1070,
+        42
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.1.1.0"
+      },
+      "geometry": "rect",
+      "text": "Not interactive enough",
+      "textPreview": "Not interactive enough",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Not interactive enough"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Not interactive enough",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Not interactive enough",
+              "fontSize": 34,
+              "color": "#203321",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cfa9w3m9",
+      "id": "12",
+      "name": "beat-text-2",
+      "bbox": [
+        210,
+        704,
+        512,
+        52
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.1.1.1"
+      },
+      "geometry": "rect",
+      "text": "Young learners need feedback, rhythm, and visible progress.",
+      "textPreview": "Young learners need feedback, rhythm, and visible progress.",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "fontSize": 21,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Young learners need feedback, rhythm, and visible progress."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Young learners need feedback, rhythm, and visible progress.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Young learners need feedback, rhythm, and visible progress.",
+              "fontSize": 21,
+              "color": "#62745F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1032lszq",
+      "id": "13",
+      "name": "beat-dot-3",
+      "bbox": [
+        96,
+        780,
+        88,
+        88
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.2.0"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#58CC02"
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u18jqh0f",
+      "id": "14",
+      "name": "beat-num-3",
+      "bbox": [
+        132,
+        804,
+        16,
+        40
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.2.0.0"
+      },
+      "geometry": "rect",
+      "text": "3",
+      "textPreview": "3",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "3"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "3",
+          "runs": [
+            {
+              "index": 1,
+              "text": "3",
+              "fontSize": 34,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jm1cfa9w",
+      "id": "15",
+      "name": "beat-label-3",
+      "bbox": [
+        210,
+        786,
+        1070,
+        42
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.2.1.0"
+      },
+      "geometry": "rect",
+      "text": "Culture gets separated",
+      "textPreview": "Culture gets separated",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Culture gets separated"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Culture gets separated",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Culture gets separated",
+              "fontSize": 34,
+              "color": "#203321",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c7u54zid",
+      "id": "16",
+      "name": "beat-text-3",
+      "bbox": [
+        210,
+        834,
+        508,
+        26
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0.2.1.1"
+      },
+      "geometry": "rect",
+      "text": "Language practice works better when culture stays close by.",
+      "textPreview": "Language practice works better when culture stays close by.",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "fontSize": 21,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Language practice works better when culture stays close by."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Language practice works better when culture stays close by.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Language practice works better when culture stays close by.",
+              "fontSize": 21,
+              "color": "#62745F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1orytsvu",
+      "id": "17",
+      "name": "problem-emphasis",
+      "bbox": [
+        1324,
+        456,
+        500,
+        500
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.1"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#FFF9DE",
+      "lineColor": "#FFD54F",
+      "lineWidth": 4
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/upwb2hwf",
+      "id": "18",
+      "name": "problem-circle-text",
+      "bbox": [
+        1400,
+        606,
+        348,
+        200
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.1.0"
+      },
+      "geometry": "rect",
+      "text": "The MVP makes the first lesson feel small, safe, and winnable.",
+      "textPreview": "The MVP makes the first lesson feel small, safe, and winnable.",
+      "resolvedFontSize": 42,
+      "resolvedTextStyle": {
+        "fontSize": 42,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The MVP makes the"
+          },
+          {
+            "index": 2,
+            "text": "first lesson feel"
+          },
+          {
+            "index": 3,
+            "text": "small, safe, and"
+          },
+          {
+            "index": 4,
+            "text": "winnable."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The MVP makes the first lesson feel small, safe, and winnable.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The MVP makes the first lesson feel small, safe, and winnable.",
+              "fontSize": 42,
+              "color": "#203321",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": [
+    {
+      "index": 1,
+      "frame": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "baseUnit": 8,
+      "root": {
+        "path": "0",
+        "kind": "panel",
+        "name": "slide-bg",
+        "requestedSize": {
+          "width": {
+            "mode": "fill",
+            "value": 1
+          },
+          "height": {
+            "mode": "fill",
+            "value": 1
+          }
+        },
+        "intrinsicSize": {
+          "width": 0,
+          "height": 0
+        },
+        "frame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "snappedFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "children": [
+          {
+            "path": "0.0",
+            "kind": "column",
+            "name": "slide-root",
+            "requestedSize": {
+              "width": {
+                "mode": "fill",
+                "value": 1
+              },
+              "height": {
+                "mode": "fill",
+                "value": 1
+              }
+            },
+            "intrinsicSize": {
+              "width": 192,
+              "height": 477.6
+            },
+            "frame": {
+              "left": 0,
+              "top": 0,
+              "width": 1920,
+              "height": 1080
+            },
+            "children": [
+              {
+                "path": "0.0.0",
+                "kind": "column",
+                "name": "title-stack",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 1394.23,
+                  "height": 299.6
+                },
+                "frame": {
+                  "left": 96,
+                  "top": 72,
+                  "width": 1728,
+                  "height": 299.6
+                },
+                "children": [
+                  {
+                    "path": "0.0.0.0",
+                    "kind": "text",
+                    "name": "kicker",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 21.6
+                    },
+                    "frame": {
+                      "left": 96,
+                      "top": 72,
+                      "width": 1728,
+                      "height": 21.6
+                    },
+                    "snappedFrame": {
+                      "left": 96,
+                      "top": 72,
+                      "width": 1728,
+                      "height": 22
+                    },
+                    "children": [],
+                    "text": "THE PROBLEM",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/bm58z25k",
+                      "id": "2",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "kind": "text",
+                    "name": "slide-title",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 1480
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 158
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 1394.23,
+                      "height": 158
+                    },
+                    "frame": {
+                      "left": 96,
+                      "top": 107.6,
+                      "width": 1394.23,
+                      "height": 158
+                    },
+                    "snappedFrame": {
+                      "left": 96,
+                      "top": 108,
+                      "width": 1394,
+                      "height": 158
+                    },
+                    "children": [],
+                    "text": "Beginner Tibetan learning tools are often too serious for kids.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/m1cfa9w3",
+                      "id": "3",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.2",
+                    "kind": "text",
+                    "name": "slide-subtitle",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 1240
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 92
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 1189.09,
+                      "height": 92
+                    },
+                    "frame": {
+                      "left": 96,
+                      "top": 279.6,
+                      "width": 1189.09,
+                      "height": 92
+                    },
+                    "snappedFrame": {
+                      "left": 96,
+                      "top": 280,
+                      "width": 1190,
+                      "height": 92
+                    },
+                    "children": [],
+                    "text": "For diaspora families and community teachers, the first step needs to feel welcoming, guided, and repeatable.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/tgfmlkjm",
+                      "id": "4",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 14,
+                "effectiveGap": 14,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 96,
+                  "top": 72,
+                  "width": 1728,
+                  "height": 299.6
+                },
+                "items": [
+                  {
+                    "path": "0.0.0.0",
+                    "frame": {
+                      "left": 96,
+                      "top": 72,
+                      "width": 1728,
+                      "height": 21.6
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "frame": {
+                      "left": 96,
+                      "top": 107.6,
+                      "width": 1394.23,
+                      "height": 158
+                    }
+                  },
+                  {
+                    "path": "0.0.0.2",
+                    "frame": {
+                      "left": 96,
+                      "top": 279.6,
+                      "width": 1189.09,
+                      "height": 92
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.1",
+                "kind": "row",
+                "name": "problem-row",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 544,
+                  "height": 500
+                },
+                "frame": {
+                  "left": 96,
+                  "top": 405.6,
+                  "width": 1728,
+                  "height": 602.4
+                },
+                "children": [
+                  {
+                    "path": "0.0.1.0",
+                    "kind": "column",
+                    "name": "problem-copy",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 312
+                    },
+                    "frame": {
+                      "left": 96,
+                      "top": 544,
+                      "width": 1184,
+                      "height": 324
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.1.0.0",
+                        "kind": "row",
+                        "name": "beat-1",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 114,
+                          "height": 88
+                        },
+                        "frame": {
+                          "left": 96,
+                          "top": 544,
+                          "width": 1184,
+                          "height": 88
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.1.0.0.0",
+                            "kind": "panel",
+                            "name": "beat-dot-1",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 88
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 17.23,
+                              "height": 40.8
+                            },
+                            "frame": {
+                              "left": 96,
+                              "top": 544,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "snappedFrame": {
+                              "left": 96,
+                              "top": 544,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "children": [
+                              {
+                                "path": "0.0.1.0.0.0.0",
+                                "kind": "text",
+                                "name": "beat-num-1",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "hug"
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 17.23,
+                                  "height": 40.8
+                                },
+                                "frame": {
+                                  "left": 132,
+                                  "top": 568,
+                                  "width": 16,
+                                  "height": 40
+                                },
+                                "snappedFrame": {
+                                  "left": 132,
+                                  "top": 568,
+                                  "width": 16,
+                                  "height": 40
+                                },
+                                "children": [],
+                                "text": "1",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/bat47y1k",
+                                  "id": "6",
+                                  "kind": "shape"
+                                }
+                              }
+                            ],
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            },
+                            "align": "center",
+                            "justify": "center",
+                            "contentFrame": {
+                              "left": 96,
+                              "top": 544,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "element": {
+                              "aid": "sh/4vmtwra5",
+                              "id": "5",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.0.1",
+                            "kind": "column",
+                            "name": "beat-copy-1",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 562.86,
+                              "height": 74
+                            },
+                            "frame": {
+                              "left": 210,
+                              "top": 550,
+                              "width": 1070,
+                              "height": 76
+                            },
+                            "children": [
+                              {
+                                "path": "0.0.1.0.0.1.0",
+                                "kind": "text",
+                                "name": "beat-label-1",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "fill",
+                                    "value": 1
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 0,
+                                  "height": 40.8
+                                },
+                                "frame": {
+                                  "left": 210,
+                                  "top": 550,
+                                  "width": 1070,
+                                  "height": 40.8
+                                },
+                                "snappedFrame": {
+                                  "left": 210,
+                                  "top": 550,
+                                  "width": 1070,
+                                  "height": 42
+                                },
+                                "children": [],
+                                "text": "Too academic",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/mp0bi9s3",
+                                  "id": "7",
+                                  "kind": "shape"
+                                }
+                              },
+                              {
+                                "path": "0.0.1.0.0.1.1",
+                                "kind": "text",
+                                "name": "beat-text-1",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "wrap",
+                                    "max": 1040
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 562.86,
+                                  "height": 25.2
+                                },
+                                "frame": {
+                                  "left": 210,
+                                  "top": 598.8,
+                                  "width": 562.86,
+                                  "height": 25.2
+                                },
+                                "snappedFrame": {
+                                  "left": 210,
+                                  "top": 598,
+                                  "width": 562,
+                                  "height": 26
+                                },
+                                "children": [],
+                                "text": "Many resources assume older learners or classroom-style reading.",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/t83itgfm",
+                                  "id": "8",
+                                  "kind": "shape"
+                                }
+                              }
+                            ],
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            },
+                            "gap": 8,
+                            "effectiveGap": 8,
+                            "justifyOffset": 0,
+                            "align": "start",
+                            "justify": "start",
+                            "contentFrame": {
+                              "left": 210,
+                              "top": 550,
+                              "width": 1070,
+                              "height": 76
+                            },
+                            "items": [
+                              {
+                                "path": "0.0.1.0.0.1.0",
+                                "frame": {
+                                  "left": 210,
+                                  "top": 550,
+                                  "width": 1070,
+                                  "height": 40.8
+                                }
+                              },
+                              {
+                                "path": "0.0.1.0.0.1.1",
+                                "frame": {
+                                  "left": 210,
+                                  "top": 598.8,
+                                  "width": 562.86,
+                                  "height": 25.2
+                                }
+                              }
+                            ]
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 26,
+                        "effectiveGap": 26,
+                        "justifyOffset": 0,
+                        "align": "center",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 96,
+                          "top": 544,
+                          "width": 1184,
+                          "height": 88
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.1.0.0.0",
+                            "frame": {
+                              "left": 96,
+                              "top": 544,
+                              "width": 88,
+                              "height": 88
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.0.1",
+                            "frame": {
+                              "left": 210,
+                              "top": 550,
+                              "width": 1070,
+                              "height": 76
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "path": "0.0.1.0.1",
+                        "kind": "row",
+                        "name": "beat-2",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 114,
+                          "height": 88
+                        },
+                        "frame": {
+                          "left": 96,
+                          "top": 656,
+                          "width": 1184,
+                          "height": 99.2
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.1.0.1.0",
+                            "kind": "panel",
+                            "name": "beat-dot-2",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 88
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 17.23,
+                              "height": 40.8
+                            },
+                            "frame": {
+                              "left": 96,
+                              "top": 662,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "snappedFrame": {
+                              "left": 96,
+                              "top": 662,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "children": [
+                              {
+                                "path": "0.0.1.0.1.0.0",
+                                "kind": "text",
+                                "name": "beat-num-2",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "hug"
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 17.23,
+                                  "height": 40.8
+                                },
+                                "frame": {
+                                  "left": 132,
+                                  "top": 686,
+                                  "width": 16,
+                                  "height": 40
+                                },
+                                "snappedFrame": {
+                                  "left": 132,
+                                  "top": 686,
+                                  "width": 16,
+                                  "height": 40
+                                },
+                                "children": [],
+                                "text": "2",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/u9knih4b",
+                                  "id": "10",
+                                  "kind": "shape"
+                                }
+                              }
+                            ],
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            },
+                            "align": "center",
+                            "justify": "center",
+                            "contentFrame": {
+                              "left": 96,
+                              "top": 662,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "element": {
+                              "aid": "sh/4nap4r65",
+                              "id": "9",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.1.1",
+                            "kind": "column",
+                            "name": "beat-copy-2",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 511.41,
+                              "height": 74
+                            },
+                            "frame": {
+                              "left": 210,
+                              "top": 656,
+                              "width": 1070,
+                              "height": 100
+                            },
+                            "children": [
+                              {
+                                "path": "0.0.1.0.1.1.0",
+                                "kind": "text",
+                                "name": "beat-label-2",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "fill",
+                                    "value": 1
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 0,
+                                  "height": 40.8
+                                },
+                                "frame": {
+                                  "left": 210,
+                                  "top": 656,
+                                  "width": 1070,
+                                  "height": 40.8
+                                },
+                                "snappedFrame": {
+                                  "left": 210,
+                                  "top": 656,
+                                  "width": 1070,
+                                  "height": 42
+                                },
+                                "children": [],
+                                "text": "Not interactive enough",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/judg7ads",
+                                  "id": "11",
+                                  "kind": "shape"
+                                }
+                              },
+                              {
+                                "path": "0.0.1.0.1.1.1",
+                                "kind": "text",
+                                "name": "beat-text-2",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "wrap",
+                                    "max": 1040
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 511.41,
+                                  "height": 25.2
+                                },
+                                "frame": {
+                                  "left": 210,
+                                  "top": 704.8,
+                                  "width": 511.41,
+                                  "height": 50.4
+                                },
+                                "snappedFrame": {
+                                  "left": 210,
+                                  "top": 704,
+                                  "width": 512,
+                                  "height": 52
+                                },
+                                "children": [],
+                                "text": "Young learners need feedback, rhythm, and visible progress.",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/cfa9w3m9",
+                                  "id": "12",
+                                  "kind": "shape"
+                                }
+                              }
+                            ],
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            },
+                            "gap": 8,
+                            "effectiveGap": 8,
+                            "justifyOffset": 0,
+                            "align": "start",
+                            "justify": "start",
+                            "contentFrame": {
+                              "left": 210,
+                              "top": 656,
+                              "width": 1070,
+                              "height": 100
+                            },
+                            "items": [
+                              {
+                                "path": "0.0.1.0.1.1.0",
+                                "frame": {
+                                  "left": 210,
+                                  "top": 656,
+                                  "width": 1070,
+                                  "height": 40.8
+                                }
+                              },
+                              {
+                                "path": "0.0.1.0.1.1.1",
+                                "frame": {
+                                  "left": 210,
+                                  "top": 704.8,
+                                  "width": 511.41,
+                                  "height": 50.4
+                                }
+                              }
+                            ]
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 26,
+                        "effectiveGap": 26,
+                        "justifyOffset": 0,
+                        "align": "center",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 96,
+                          "top": 656,
+                          "width": 1184,
+                          "height": 99.2
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.1.0.1.0",
+                            "frame": {
+                              "left": 96,
+                              "top": 662,
+                              "width": 88,
+                              "height": 88
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.1.1",
+                            "frame": {
+                              "left": 210,
+                              "top": 656,
+                              "width": 1070,
+                              "height": 100
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "path": "0.0.1.0.2",
+                        "kind": "row",
+                        "name": "beat-3",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 114,
+                          "height": 88
+                        },
+                        "frame": {
+                          "left": 96,
+                          "top": 779.2,
+                          "width": 1184,
+                          "height": 88
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.1.0.2.0",
+                            "kind": "panel",
+                            "name": "beat-dot-3",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 88
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 17.23,
+                              "height": 40.8
+                            },
+                            "frame": {
+                              "left": 96,
+                              "top": 780,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "snappedFrame": {
+                              "left": 96,
+                              "top": 780,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "children": [
+                              {
+                                "path": "0.0.1.0.2.0.0",
+                                "kind": "text",
+                                "name": "beat-num-3",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "hug"
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 17.23,
+                                  "height": 40.8
+                                },
+                                "frame": {
+                                  "left": 132,
+                                  "top": 804,
+                                  "width": 16,
+                                  "height": 40
+                                },
+                                "snappedFrame": {
+                                  "left": 132,
+                                  "top": 804,
+                                  "width": 16,
+                                  "height": 40
+                                },
+                                "children": [],
+                                "text": "3",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/u18jqh0f",
+                                  "id": "14",
+                                  "kind": "shape"
+                                }
+                              }
+                            ],
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            },
+                            "align": "center",
+                            "justify": "center",
+                            "contentFrame": {
+                              "left": 96,
+                              "top": 780,
+                              "width": 88,
+                              "height": 88
+                            },
+                            "element": {
+                              "aid": "sh/1032lszq",
+                              "id": "13",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.2.1",
+                            "kind": "column",
+                            "name": "beat-copy-3",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 507.5,
+                              "height": 74
+                            },
+                            "frame": {
+                              "left": 210,
+                              "top": 786,
+                              "width": 1070,
+                              "height": 76
+                            },
+                            "children": [
+                              {
+                                "path": "0.0.1.0.2.1.0",
+                                "kind": "text",
+                                "name": "beat-label-3",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "fill",
+                                    "value": 1
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 0,
+                                  "height": 40.8
+                                },
+                                "frame": {
+                                  "left": 210,
+                                  "top": 786,
+                                  "width": 1070,
+                                  "height": 40.8
+                                },
+                                "snappedFrame": {
+                                  "left": 210,
+                                  "top": 786,
+                                  "width": 1070,
+                                  "height": 42
+                                },
+                                "children": [],
+                                "text": "Culture gets separated",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/jm1cfa9w",
+                                  "id": "15",
+                                  "kind": "shape"
+                                }
+                              },
+                              {
+                                "path": "0.0.1.0.2.1.1",
+                                "kind": "text",
+                                "name": "beat-text-3",
+                                "requestedSize": {
+                                  "width": {
+                                    "mode": "wrap",
+                                    "max": 1040
+                                  },
+                                  "height": {
+                                    "mode": "hug"
+                                  }
+                                },
+                                "intrinsicSize": {
+                                  "width": 507.5,
+                                  "height": 25.2
+                                },
+                                "frame": {
+                                  "left": 210,
+                                  "top": 834.8,
+                                  "width": 507.5,
+                                  "height": 25.2
+                                },
+                                "snappedFrame": {
+                                  "left": 210,
+                                  "top": 834,
+                                  "width": 508,
+                                  "height": 26
+                                },
+                                "children": [],
+                                "text": "Language practice works better when culture stays close by.",
+                                "transform": "none",
+                                "element": {
+                                  "aid": "sh/c7u54zid",
+                                  "id": "16",
+                                  "kind": "shape"
+                                }
+                              }
+                            ],
+                            "padding": {
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0,
+                              "left": 0
+                            },
+                            "gap": 8,
+                            "effectiveGap": 8,
+                            "justifyOffset": 0,
+                            "align": "start",
+                            "justify": "start",
+                            "contentFrame": {
+                              "left": 210,
+                              "top": 786,
+                              "width": 1070,
+                              "height": 76
+                            },
+                            "items": [
+                              {
+                                "path": "0.0.1.0.2.1.0",
+                                "frame": {
+                                  "left": 210,
+                                  "top": 786,
+                                  "width": 1070,
+                                  "height": 40.8
+                                }
+                              },
+                              {
+                                "path": "0.0.1.0.2.1.1",
+                                "frame": {
+                                  "left": 210,
+                                  "top": 834.8,
+                                  "width": 507.5,
+                                  "height": 25.2
+                                }
+                              }
+                            ]
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 26,
+                        "effectiveGap": 26,
+                        "justifyOffset": 0,
+                        "align": "center",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 96,
+                          "top": 779.2,
+                          "width": 1184,
+                          "height": 88
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.1.0.2.0",
+                            "frame": {
+                              "left": 96,
+                              "top": 780,
+                              "width": 88,
+                              "height": 88
+                            }
+                          },
+                          {
+                            "path": "0.0.1.0.2.1",
+                            "frame": {
+                              "left": 210,
+                              "top": 786,
+                              "width": 1070,
+                              "height": 76
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 24,
+                    "effectiveGap": 24,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 96,
+                      "top": 544,
+                      "width": 1184,
+                      "height": 324
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.1.0.0",
+                        "frame": {
+                          "left": 96,
+                          "top": 544,
+                          "width": 1184,
+                          "height": 88
+                        }
+                      },
+                      {
+                        "path": "0.0.1.0.1",
+                        "frame": {
+                          "left": 96,
+                          "top": 656,
+                          "width": 1184,
+                          "height": 99.2
+                        }
+                      },
+                      {
+                        "path": "0.0.1.0.2",
+                        "frame": {
+                          "left": 96,
+                          "top": 779.2,
+                          "width": 1184,
+                          "height": 88
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "path": "0.0.1.1",
+                    "kind": "panel",
+                    "name": "problem-emphasis",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fixed",
+                        "value": 500
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 500
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 450.91,
+                      "height": 305.6
+                    },
+                    "frame": {
+                      "left": 1324,
+                      "top": 456,
+                      "width": 500,
+                      "height": 500
+                    },
+                    "snappedFrame": {
+                      "left": 1324,
+                      "top": 456,
+                      "width": 500,
+                      "height": 500
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.1.1.0",
+                        "kind": "text",
+                        "name": "problem-circle-text",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "wrap",
+                            "max": 360
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 346.91,
+                          "height": 201.6
+                        },
+                        "frame": {
+                          "left": 1400,
+                          "top": 606,
+                          "width": 348,
+                          "height": 200
+                        },
+                        "snappedFrame": {
+                          "left": 1400,
+                          "top": 606,
+                          "width": 348,
+                          "height": 200
+                        },
+                        "children": [],
+                        "text": "The MVP makes the first lesson feel small, safe, and winnable.",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/upwb2hwf",
+                          "id": "18",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 52,
+                      "right": 52,
+                      "bottom": 52,
+                      "left": 52
+                    },
+                    "align": "center",
+                    "justify": "center",
+                    "contentFrame": {
+                      "left": 1376,
+                      "top": 508,
+                      "width": 396,
+                      "height": 396
+                    },
+                    "element": {
+                      "aid": "sh/1orytsvu",
+                      "id": "17",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 44,
+                "effectiveGap": 44,
+                "justifyOffset": 0,
+                "align": "center",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 96,
+                  "top": 405.6,
+                  "width": 1728,
+                  "height": 602.4
+                },
+                "items": [
+                  {
+                    "path": "0.0.1.0",
+                    "frame": {
+                      "left": 96,
+                      "top": 544,
+                      "width": 1184,
+                      "height": 324
+                    }
+                  },
+                  {
+                    "path": "0.0.1.1",
+                    "frame": {
+                      "left": 1324,
+                      "top": 456,
+                      "width": 500,
+                      "height": 500
+                    }
+                  }
+                ]
+              }
+            ],
+            "padding": {
+              "top": 72,
+              "right": 96,
+              "bottom": 72,
+              "left": 96
+            },
+            "gap": 34,
+            "effectiveGap": 34,
+            "justifyOffset": 0,
+            "align": "start",
+            "justify": "start",
+            "contentFrame": {
+              "left": 96,
+              "top": 72,
+              "width": 1728,
+              "height": 936
+            },
+            "items": [
+              {
+                "path": "0.0.0",
+                "frame": {
+                  "left": 96,
+                  "top": 72,
+                  "width": 1728,
+                  "height": 299.6
+                }
+              },
+              {
+                "path": "0.0.1",
+                "frame": {
+                  "left": 96,
+                  "top": 405.6,
+                  "width": 1728,
+                  "height": 602.4
+                }
+              }
+            ]
+          }
+        ],
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "align": "start",
+        "justify": "start",
+        "contentFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "element": {
+          "aid": "sh/47y1kre1",
+          "id": "1",
+          "kind": "shape"
+        }
+      }
+    }
+  ]
+}

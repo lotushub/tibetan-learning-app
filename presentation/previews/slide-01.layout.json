@@ -1,0 +1,1511 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/udg5rt",
+    "id": "udg5rt",
+    "slide": 1,
+    "layoutId": "711b9c8e-d964-4399-a9eb-24e6090711a2",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "506230ae-ce0f-4811-a0e9-b0151921f7ae",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "711b9c8e-d964-4399-a9eb-24e6090711a2",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "506230ae-ce0f-4811-a0e9-b0151921f7ae",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "506230ae-ce0f-4811-a0e9-b0151921f7ae",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/n29gr2p8",
+      "id": "1",
+      "name": "cover-bg",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0"
+      },
+      "geometry": "rect",
+      "fillColor": "#071322"
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gn29gr2p",
+      "id": "2",
+      "name": "cover-title-line-1",
+      "bbox": [
+        108,
+        306,
+        976,
+        74
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "Tibetan",
+      "textPreview": "Tibetan",
+      "resolvedFontSize": 64,
+      "resolvedTextStyle": {
+        "fontSize": 64,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Tibetan"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Tibetan",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Tibetan",
+              "fontSize": 64,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/58z25kb6",
+      "id": "3",
+      "name": "cover-title-line-2",
+      "bbox": [
+        108,
+        394,
+        976,
+        74
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.1"
+      },
+      "geometry": "rect",
+      "text": "Kids",
+      "textPreview": "Kids",
+      "resolvedFontSize": 64,
+      "resolvedTextStyle": {
+        "fontSize": 64,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Kids"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Kids",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Kids",
+              "fontSize": 64,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y90je9cv",
+      "id": "4",
+      "name": "cover-title-line-3",
+      "bbox": [
+        108,
+        482,
+        976,
+        74
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.2"
+      },
+      "geometry": "rect",
+      "text": "Learning",
+      "textPreview": "Learning",
+      "resolvedFontSize": 64,
+      "resolvedTextStyle": {
+        "fontSize": 64,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Learning"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Learning",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Learning",
+              "fontSize": 64,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nuxc3ylc",
+      "id": "5",
+      "name": "cover-promise",
+      "bbox": [
+        108,
+        570,
+        362,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.3"
+      },
+      "geometry": "rect",
+      "text": "Learn first. Check after.",
+      "textPreview": "Learn first. Check after.",
+      "resolvedFontSize": 38,
+      "resolvedTextStyle": {
+        "fontSize": 38,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Learn first. Check after."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Learn first. Check after.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Learn first. Check after.",
+              "fontSize": 38,
+              "color": "#FFD54F",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gbq1oryt",
+      "id": "6",
+      "name": "cover-subtitle",
+      "bbox": [
+        108,
+        630,
+        772,
+        68
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.4"
+      },
+      "geometry": "rect",
+      "text": "A two-minute presentation for a child-friendly Tibetan language and culture app.",
+      "textPreview": "A two-minute presentation for a child-friendly Tibetan language and culture app.",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "fontSize": 28,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "A two-minute presentation for a child-friendly Tibetan language and"
+          },
+          {
+            "index": 2,
+            "text": "culture app."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "A two-minute presentation for a child-friendly Tibetan language and culture app.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "A two-minute presentation for a child-friendly Tibetan language and culture app.",
+              "fontSize": 28,
+              "color": "#DDECD8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5wjudg7a",
+      "id": "7",
+      "name": "logo-stage",
+      "bbox": [
+        1147.14,
+        178,
+        664.86,
+        650
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#E4F2C6",
+      "lineWidth": 4
+    },
+    {
+      "order": 8,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/3ex0nuxc",
+      "id": "8",
+      "name": "brand-logo",
+      "bbox": [
+        1206,
+        236,
+        548,
+        536
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1.0"
+      },
+      "alt": "Tibetan Kids Learning logo",
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "351e845f-acf1-4e77-8d7b-ec6961556804",
+        "contentType": "image/png",
+        "byteLength": 575413
+      }
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nqxs72x4",
+      "id": "9",
+      "name": "chip-ages-4-12",
+      "bbox": [
+        108,
+        954,
+        230,
+        48
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#143119",
+      "lineColor": "#D5E6AC",
+      "lineWidth": 2
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z25kb6xk",
+      "id": "10",
+      "name": "chip-text-ages-4-12",
+      "bbox": [
+        132,
+        966,
+        182,
+        24
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0"
+      },
+      "geometry": "rect",
+      "text": "Ages 4-12",
+      "textPreview": "Ages 4-12",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Ages 4-12"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Ages 4-12",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Ages 4-12",
+              "fontSize": 20,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6hcrmhk3",
+      "id": "11",
+      "name": "chip-15-beginner-lessons",
+      "bbox": [
+        354,
+        954,
+        230,
+        48
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#143119",
+      "lineColor": "#D5E6AC",
+      "lineWidth": 2
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d8v6psfi",
+      "id": "12",
+      "name": "chip-text-15-beginner-lessons",
+      "bbox": [
+        378,
+        966,
+        182,
+        24
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1.0"
+      },
+      "geometry": "rect",
+      "text": "15 beginner lessons",
+      "textPreview": "15 beginner lessons",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "15 beginner lessons"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "15 beginner lessons",
+          "runs": [
+            {
+              "index": 1,
+              "text": "15 beginner lessons",
+              "fontSize": 20,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/onyd0z61",
+      "id": "13",
+      "name": "chip-ai-history",
+      "bbox": [
+        600,
+        954,
+        230,
+        48
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.2"
+      },
+      "geometry": "roundRect",
+      "fillColor": "#143119",
+      "lineColor": "#D5E6AC",
+      "lineWidth": 2
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vahoza1g",
+      "id": "14",
+      "name": "chip-text-ai-history",
+      "bbox": [
+        624,
+        966,
+        182,
+        24
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.2.0"
+      },
+      "geometry": "rect",
+      "text": "AI history",
+      "textPreview": "AI history",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "AI history"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "AI history",
+          "runs": [
+            {
+              "index": 1,
+              "text": "AI history",
+              "fontSize": 20,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": [
+    {
+      "index": 1,
+      "frame": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "baseUnit": 8,
+      "root": {
+        "path": "0",
+        "kind": "panel",
+        "name": "cover-bg",
+        "requestedSize": {
+          "width": {
+            "mode": "fill",
+            "value": 1
+          },
+          "height": {
+            "mode": "fill",
+            "value": 1
+          }
+        },
+        "intrinsicSize": {
+          "width": 0,
+          "height": 0
+        },
+        "frame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "snappedFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "children": [
+          {
+            "path": "0.0",
+            "kind": "grid",
+            "name": "cover-root",
+            "requestedSize": {
+              "width": {
+                "mode": "fill",
+                "value": 1
+              },
+              "height": {
+                "mode": "fill",
+                "value": 1
+              }
+            },
+            "intrinsicSize": {
+              "width": 280,
+              "height": 232
+            },
+            "frame": {
+              "left": 0,
+              "top": 0,
+              "width": 1920,
+              "height": 1080
+            },
+            "children": [
+              {
+                "path": "0.0.0",
+                "kind": "column",
+                "name": "cover-copy",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 771.96,
+                  "height": 390.8
+                },
+                "frame": {
+                  "left": 108,
+                  "top": 306,
+                  "width": 975.14,
+                  "height": 392
+                },
+                "children": [
+                  {
+                    "path": "0.0.0.0",
+                    "kind": "text",
+                    "name": "cover-title-line-1",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 74
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 74
+                    },
+                    "frame": {
+                      "left": 108,
+                      "top": 306,
+                      "width": 975.14,
+                      "height": 74
+                    },
+                    "snappedFrame": {
+                      "left": 108,
+                      "top": 306,
+                      "width": 976,
+                      "height": 74
+                    },
+                    "children": [],
+                    "text": "Tibetan",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/gn29gr2p",
+                      "id": "2",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "kind": "text",
+                    "name": "cover-title-line-2",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 74
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 74
+                    },
+                    "frame": {
+                      "left": 108,
+                      "top": 394,
+                      "width": 975.14,
+                      "height": 74
+                    },
+                    "snappedFrame": {
+                      "left": 108,
+                      "top": 394,
+                      "width": 976,
+                      "height": 74
+                    },
+                    "children": [],
+                    "text": "Kids",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/58z25kb6",
+                      "id": "3",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.2",
+                    "kind": "text",
+                    "name": "cover-title-line-3",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fixed",
+                        "value": 74
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 74
+                    },
+                    "frame": {
+                      "left": 108,
+                      "top": 482,
+                      "width": 975.14,
+                      "height": 74
+                    },
+                    "snappedFrame": {
+                      "left": 108,
+                      "top": 482,
+                      "width": 976,
+                      "height": 74
+                    },
+                    "children": [],
+                    "text": "Learning",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/y90je9cv",
+                      "id": "4",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.3",
+                    "kind": "text",
+                    "name": "cover-promise",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 760
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 361.27,
+                      "height": 45.6
+                    },
+                    "frame": {
+                      "left": 108,
+                      "top": 570,
+                      "width": 361.27,
+                      "height": 45.6
+                    },
+                    "snappedFrame": {
+                      "left": 108,
+                      "top": 570,
+                      "width": 362,
+                      "height": 46
+                    },
+                    "children": [],
+                    "text": "Learn first. Check after.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/nuxc3ylc",
+                      "id": "5",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.4",
+                    "kind": "text",
+                    "name": "cover-subtitle",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 850
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 771.96,
+                      "height": 67.2
+                    },
+                    "frame": {
+                      "left": 108,
+                      "top": 629.6,
+                      "width": 771.96,
+                      "height": 67.2
+                    },
+                    "snappedFrame": {
+                      "left": 108,
+                      "top": 630,
+                      "width": 772,
+                      "height": 68
+                    },
+                    "children": [],
+                    "text": "A two-minute presentation for a child-friendly Tibetan language and culture app.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/gbq1oryt",
+                      "id": "6",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 14,
+                "effectiveGap": 14,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 108,
+                  "top": 306,
+                  "width": 975.14,
+                  "height": 392
+                },
+                "items": [
+                  {
+                    "path": "0.0.0.0",
+                    "frame": {
+                      "left": 108,
+                      "top": 306,
+                      "width": 975.14,
+                      "height": 74
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "frame": {
+                      "left": 108,
+                      "top": 394,
+                      "width": 975.14,
+                      "height": 74
+                    }
+                  },
+                  {
+                    "path": "0.0.0.2",
+                    "frame": {
+                      "left": 108,
+                      "top": 482,
+                      "width": 975.14,
+                      "height": 74
+                    }
+                  },
+                  {
+                    "path": "0.0.0.3",
+                    "frame": {
+                      "left": 108,
+                      "top": 570,
+                      "width": 361.27,
+                      "height": 45.6
+                    }
+                  },
+                  {
+                    "path": "0.0.0.4",
+                    "frame": {
+                      "left": 108,
+                      "top": 629.6,
+                      "width": 771.96,
+                      "height": 67.2
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.1",
+                "kind": "panel",
+                "name": "logo-stage",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fixed",
+                    "value": 650
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 116,
+                  "height": 116
+                },
+                "frame": {
+                  "left": 1147.14,
+                  "top": 178,
+                  "width": 664.86,
+                  "height": 650
+                },
+                "snappedFrame": {
+                  "left": 1147.14,
+                  "top": 178,
+                  "width": 664.86,
+                  "height": 650
+                },
+                "children": [
+                  {
+                    "path": "0.0.1.0",
+                    "kind": "image",
+                    "name": "brand-logo",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 0
+                    },
+                    "frame": {
+                      "left": 1206,
+                      "top": 236,
+                      "width": 548,
+                      "height": 536
+                    },
+                    "snappedFrame": {
+                      "left": 1206,
+                      "top": 236,
+                      "width": 548,
+                      "height": 536
+                    },
+                    "children": [],
+                    "source": {
+                      "kind": "dataUrl"
+                    },
+                    "fit": "contain",
+                    "alt": "Tibetan Kids Learning logo",
+                    "element": {
+                      "aid": "im/3ex0nuxc",
+                      "id": "8",
+                      "kind": "image"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 58,
+                  "right": 58,
+                  "bottom": 58,
+                  "left": 58
+                },
+                "align": "center",
+                "justify": "center",
+                "contentFrame": {
+                  "left": 1205.14,
+                  "top": 236,
+                  "width": 548.86,
+                  "height": 534
+                },
+                "element": {
+                  "aid": "sh/5wjudg7a",
+                  "id": "7",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.2",
+                "kind": "row",
+                "name": "cover-tags",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 722,
+                  "height": 48
+                },
+                "frame": {
+                  "left": 108,
+                  "top": 954,
+                  "width": 1704,
+                  "height": 48
+                },
+                "children": [
+                  {
+                    "path": "0.0.2.0",
+                    "kind": "panel",
+                    "name": "chip-ages-4-12",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fixed",
+                        "value": 230
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 108,
+                      "top": 954,
+                      "width": 230,
+                      "height": 48
+                    },
+                    "snappedFrame": {
+                      "left": 108,
+                      "top": 954,
+                      "width": 230,
+                      "height": 48
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.0.0",
+                        "kind": "text",
+                        "name": "chip-text-ages-4-12",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 24
+                        },
+                        "frame": {
+                          "left": 132,
+                          "top": 966,
+                          "width": 182,
+                          "height": 24
+                        },
+                        "snappedFrame": {
+                          "left": 132,
+                          "top": 966,
+                          "width": 182,
+                          "height": 24
+                        },
+                        "children": [],
+                        "text": "Ages 4-12",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/z25kb6xk",
+                          "id": "10",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 12,
+                      "right": 24,
+                      "bottom": 12,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 132,
+                      "top": 966,
+                      "width": 182,
+                      "height": 24
+                    },
+                    "element": {
+                      "aid": "sh/nqxs72x4",
+                      "id": "9",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.2.1",
+                    "kind": "panel",
+                    "name": "chip-15-beginner-lessons",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fixed",
+                        "value": 230
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 354,
+                      "top": 954,
+                      "width": 230,
+                      "height": 48
+                    },
+                    "snappedFrame": {
+                      "left": 354,
+                      "top": 954,
+                      "width": 230,
+                      "height": 48
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.1.0",
+                        "kind": "text",
+                        "name": "chip-text-15-beginner-lessons",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 24
+                        },
+                        "frame": {
+                          "left": 378,
+                          "top": 966,
+                          "width": 182,
+                          "height": 24
+                        },
+                        "snappedFrame": {
+                          "left": 378,
+                          "top": 966,
+                          "width": 182,
+                          "height": 24
+                        },
+                        "children": [],
+                        "text": "15 beginner lessons",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/d8v6psfi",
+                          "id": "12",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 12,
+                      "right": 24,
+                      "bottom": 12,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 378,
+                      "top": 966,
+                      "width": 182,
+                      "height": 24
+                    },
+                    "element": {
+                      "aid": "sh/6hcrmhk3",
+                      "id": "11",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.2.2",
+                    "kind": "panel",
+                    "name": "chip-ai-history",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fixed",
+                        "value": 230
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 600,
+                      "top": 954,
+                      "width": 230,
+                      "height": 48
+                    },
+                    "snappedFrame": {
+                      "left": 600,
+                      "top": 954,
+                      "width": 230,
+                      "height": 48
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.2.0",
+                        "kind": "text",
+                        "name": "chip-text-ai-history",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 24
+                        },
+                        "frame": {
+                          "left": 624,
+                          "top": 966,
+                          "width": 182,
+                          "height": 24
+                        },
+                        "snappedFrame": {
+                          "left": 624,
+                          "top": 966,
+                          "width": 182,
+                          "height": 24
+                        },
+                        "children": [],
+                        "text": "AI history",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/vahoza1g",
+                          "id": "14",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 12,
+                      "right": 24,
+                      "bottom": 12,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 624,
+                      "top": 966,
+                      "width": 182,
+                      "height": 24
+                    },
+                    "element": {
+                      "aid": "sh/onyd0z61",
+                      "id": "13",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 16,
+                "effectiveGap": 16,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 108,
+                  "top": 954,
+                  "width": 1704,
+                  "height": 48
+                },
+                "items": [
+                  {
+                    "path": "0.0.2.0",
+                    "frame": {
+                      "left": 108,
+                      "top": 954,
+                      "width": 230,
+                      "height": 48
+                    }
+                  },
+                  {
+                    "path": "0.0.2.1",
+                    "frame": {
+                      "left": 354,
+                      "top": 954,
+                      "width": 230,
+                      "height": 48
+                    }
+                  },
+                  {
+                    "path": "0.0.2.2",
+                    "frame": {
+                      "left": 600,
+                      "top": 954,
+                      "width": 230,
+                      "height": 48
+                    }
+                  }
+                ]
+              }
+            ],
+            "padding": {
+              "top": 78,
+              "right": 108,
+              "bottom": 78,
+              "left": 108
+            },
+            "columnGap": 64,
+            "rowGap": 28,
+            "alignItems": "center",
+            "justifyItems": "stretch",
+            "contentFrame": {
+              "left": 108,
+              "top": 78,
+              "width": 1704,
+              "height": 924
+            },
+            "columns": [
+              {
+                "mode": "fr",
+                "value": 1.1
+              },
+              {
+                "mode": "fr",
+                "value": 0.75
+              }
+            ],
+            "rows": [
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "autoRows": "auto",
+            "resolvedRows": [
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "columnSizes": [
+              975.14,
+              664.86
+            ],
+            "rowSizes": [
+              848,
+              48
+            ],
+            "cells": [
+              {
+                "path": "0.0.0",
+                "column": 0,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 108,
+                  "top": 78,
+                  "width": 975.14,
+                  "height": 848
+                }
+              },
+              {
+                "path": "0.0.1",
+                "column": 1,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 1147.14,
+                  "top": 78,
+                  "width": 664.86,
+                  "height": 848
+                }
+              },
+              {
+                "path": "0.0.2",
+                "column": 0,
+                "row": 1,
+                "columnSpan": 2,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 108,
+                  "top": 954,
+                  "width": 1704,
+                  "height": 48
+                }
+              }
+            ]
+          }
+        ],
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "align": "start",
+        "justify": "start",
+        "contentFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "element": {
+          "aid": "sh/n29gr2p8",
+          "id": "1",
+          "kind": "shape"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: tibetan-kids-learning
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: USE_AI_HISTORY
+        value: "true"
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4.1-mini
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: OPENROUTER_MODEL
+        value: openai/gpt-4o-mini
+      - key: OPENROUTER_APP_URL
+        value: https://tibetan-kids-learning.onrender.com
+      - key: OPENROUTER_APP_TITLE
+        value: Tibetan Kids Learning

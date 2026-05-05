@@ -1,0 +1,10 @@
+{
+  "name": "tibetan-kids-learning",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered Tibetan language and culture learning app for children",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check js/app-core.js && node --check js/app-elements.js && node --check js/app-utils.js && node --check js/app-text.js && node --check js/app-api.js && node --check js/app-alphabet-audio.js && node --check js/app-audio.js && node --check js/app-sound-check.js && node --check js/app-lesson.js && node --check js/app-history.js && node --check js/app-main.js && node --check data/lessons.js && node --check data/history-prompt.js && node --check data/history-fallbacks.js"
+  }
+}
